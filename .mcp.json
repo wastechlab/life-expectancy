@@ -2,7 +2,7 @@
   "mcpServers": {
     "wastech-mdlint": {
       "command": "npx",
-      "args": ["-y", "@wastech-mdlint/mcp-server@0.2.2"]
+      "args": ["-y", "@wastech-mdlint/mcp-server@0.5.0"]
     }
   }
 }
