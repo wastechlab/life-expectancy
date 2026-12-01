@@ -4,6 +4,16 @@ Every version that moves a result has a **Results change** section, which says w
 roughly how much. Apps that use the package repeat it in their own release notes, so people know why an estimate
 they saw before has changed.
 
+## 1.0.1
+
+Nothing in the method, the data or the calculation changed, so every result is the same as in 1.0.0 and an app
+can stay on 1.0.0.
+
+- Versions are now published to npm by this repository's release workflow through a trusted publisher, without a
+  stored npm token.
+- The development tools were updated, and `npm run docs:view` now serves the documents as web pages on your
+  machine.
+
 ## 1.0.0
 
 The first public release.

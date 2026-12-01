@@ -26,9 +26,6 @@ jobs:
         run: test "$TAG" = "v$(node -p "require('./package.json').version")"
       - run: npm ci
       - run: npm test
-      # Once the package has a trusted publisher on npm, publishing goes through OIDC and NPM_TOKEN is not set.
-      # The token exists only for the very first version, which npm requires before a trusted publisher can be
-      # configured.
+      # npm trusts this workflow as the package's publisher, so the job authenticates through OIDC and no npm token
+      # exists anywhere to leak.
       - run: npm publish
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

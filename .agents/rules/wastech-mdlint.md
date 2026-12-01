@@ -46,4 +46,4 @@ While a split waits for the user, the requested edit is still made in full. The 
 5. **Each part lands well under its warning threshold**, so the next edit does not trigger the same split again.
 6. **Verify:** `npx wastech-mdlint lint` is clean. Where the config enables them, `REF-001` and `REF-002` catch a broken link or anchor and `GRP-001` catches a new reference cycle.
 
-The `mdlint-docs` agent skill walks through a split step by step. Install it with `gh skill install VladimirMakarevich/wastech-mdlint mdlint-docs --pin v0.2.2`.
+The `mdlint-docs` agent skill walks through a split step by step. Install it with `gh skill install VladimirMakarevich/wastech-mdlint mdlint-docs --pin v0.5.0`.
