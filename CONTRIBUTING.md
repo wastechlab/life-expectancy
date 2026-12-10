@@ -7,7 +7,8 @@ reads more clearly. Start with an issue and pick the template that fits:
 - **Weight change** — an option's weight should be different.
 - **New factor** — a question or an option the method does not have.
 - **Country data** — figures or a name in the country table.
-- **Wording** — a question, an option, a description or a source reads badly or is wrong.
+- **Wording** — a question, an option, a description or a source reads badly or is wrong, in English or in a
+  translation.
 
 Anything else can be a plain issue. If you are comfortable with git, a pull request is welcome too; the
 sections below say what it needs.
@@ -45,9 +46,30 @@ Versions follow semantic versioning.
 
 | Change | Version |
 | --- | --- |
-| Texts, labels and sources that change no number | patch |
+| Texts, labels and sources that change no number, in any language | patch |
+| A new language, function or entry point | minor |
 | Anything that moves a result, such as a weight, a new question or option, new country data or the formula | minor, with a **Results change** section in the changelog |
 | An id removed or renamed, or a change to the shape of the data or the API | major |
+
+## Translations
+
+Each language other than English is one file, `data/texts/<language>.json`, named by a language tag such as
+`ru` or `pt-BR` and described by `schema/texts.schema.json`. It holds the words of each question under the
+question's id: `label`, `question`, `description`, the `overview` in the order of the English one, and the label
+of each option under the option's id. Ids, weights, sources and the tobacco rule are never translated. A new
+language needs nothing but its file: the build turns it into the entry point `texts/<language>`.
+
+A text the file does not have shows in English, so a language can be filled in a little at a time. A text with
+no letters, such as a BMI option, reads the same everywhere and needs no translation. Two checks keep a
+language in step with the English.
+
+- `npm test` fails when a language file has texts for a question, an option or an overview item the algorithm
+  does not have.
+- `npm run check-ids` warns about the texts a language does not have. On a pull request it also warns about a
+  translation whose English changed while the translation stayed as it was.
+
+A translation follows the Writing rules below in its own language and keeps each term the same in every
+question. Russian speaks to the reader as «вы», in lower case, in the warm, plain voice of Wastime.
 
 ## Writing
 
@@ -60,7 +82,7 @@ rules hold for every question, option, description and document.
 4. Let a thought develop in its own sentence instead of trailing it with a list of examples.
 5. Leave out stock phrases, marketing words and templates such as "it's not X, it's Y".
 6. Keep labels and options short; give descriptions the room they need to be clear.
-7. Use plain English; the package is English-only for now.
+7. Use plain English. Every translation is made from it, and a plain sentence translates well.
 
 Polish is not a condition for proposing anything. The final edit of every text is part of the maintainer's
 review, so a rough draft with a good source behind it is a perfectly good start.
@@ -83,7 +105,7 @@ npm run lint:md                  # links, anchors and structure of the Markdown 
 npm run typecheck
 npm run build                    # the package as it is published, in dist/
 npm run golden                   # rewrite golden/results.json
-npm run check-ids -- origin/main # the id check CI runs on a pull request
+npm run check-ids -- origin/main # the id and language check CI runs on a pull request
 ```
 
 The library code in `src/` stays free of runtime dependencies, the DOM and Node APIs, and it never reads the

@@ -1,6 +1,6 @@
 {
   "name": "@wastechlab/life-expectancy",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Life expectancy calculator: the method, the answer weights and a country table from UN World Population Prospects 2024, as pure TypeScript functions and open data.",
   "keywords": [
     "life expectancy",
@@ -23,6 +23,10 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./texts/*": {
+      "types": "./dist/generated/texts/*.d.ts",
+      "default": "./dist/generated/texts/*.js"
     }
   },
   "types": "./dist/index.d.ts",

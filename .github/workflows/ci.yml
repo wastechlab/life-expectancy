@@ -32,7 +32,8 @@ jobs:
       # fails here until golden/results.json is regenerated and committed with it.
       - run: npm test
       - run: npm run build
-      - name: Ids kept within the major version
+      # Also checks each language in data/texts against the algorithm, and shows what it lacks as annotations.
+      - name: Ids kept within the major version, languages in step with the algorithm
         if: github.event_name == 'pull_request'
         env:
           BASE_REF: ${{ github.base_ref }}

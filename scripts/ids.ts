@@ -1,12 +1,16 @@
-import type { Algorithm } from '../src/types';
+import type { Algorithm, AlgorithmTexts } from '../src/types';
 
 const BMI_QUESTION_ID = 'bmiControl';
 /** "<25", "28" or "44>": the BMI answer is matched to a measured index by the number in its id. */
 const BMI_OPTION_ID = /^(<\d+(\.\d+)?|\d+(\.\d+)?|\d+(\.\d+)?>)$/;
+/** A text with no letter, such as a BMI option's "<25", reads the same in every language. */
+const LETTER = /\p{L}/u;
 
 export interface Release {
     algorithm: Algorithm;
     version: string;
+    /** Language → the texts of data/texts/<language>.json. */
+    texts: Record<string, AlgorithmTexts>;
 }
 
 function major(version: string): number {
@@ -46,4 +50,135 @@ export function idProblems(base: Release | null, head: Release): string[] {
     }
 
     return problems;
+}
+
+const optionPath = (questionId: string, optionId: string): string => `${questionId}.options[${JSON.stringify(optionId)}]`;
+
+/** Every text of the algorithm, by a path such as `stressControl.overview[1].body` or `stressControl.options["Low"]`. */
+function englishTexts(algorithm: Algorithm): Map<string, string> {
+    const texts = new Map<string, string>();
+    for (const question of algorithm.questions) {
+        texts.set(`${question.id}.label`, question.label);
+        texts.set(`${question.id}.question`, question.question);
+        texts.set(`${question.id}.description`, question.description);
+        question.overview.forEach((item, index) => {
+            texts.set(`${question.id}.overview[${index}].title`, item.title);
+            texts.set(`${question.id}.overview[${index}].body`, item.body);
+        });
+        for (const option of question.options) {
+            texts.set(optionPath(question.id, option.id), option.label);
+        }
+    }
+    return texts;
+}
+
+/** Every text of a language, by the same paths as `englishTexts`. */
+function translatedTexts(texts: AlgorithmTexts): Map<string, string> {
+    const translated = new Map<string, string>();
+    const add = (path: string, text: string | undefined): void => {
+        if (text !== undefined) {
+            translated.set(path, text);
+        }
+    };
+    for (const [id, question] of Object.entries(texts.questions)) {
+        add(`${id}.label`, question.label);
+        add(`${id}.question`, question.question);
+        add(`${id}.description`, question.description);
+        (question.overview ?? []).forEach((item, index) => {
+            add(`${id}.overview[${index}].title`, item.title);
+            add(`${id}.overview[${index}].body`, item.body);
+        });
+        for (const [optionId, label] of Object.entries(question.options ?? {})) {
+            add(optionPath(id, optionId), label);
+        }
+    }
+    return translated;
+}
+
+export interface TextsReport {
+    /** Questions, options and overview items the language has texts for and the algorithm does not have. */
+    stale: string[];
+    /** Texts of the algorithm the language has no translation for, so they show in English. */
+    missing: string[];
+}
+
+/** How one language's texts match the algorithm. */
+export function textsReport(algorithm: Algorithm, texts: AlgorithmTexts): TextsReport {
+    const stale: string[] = [];
+    for (const [id, question] of Object.entries(texts.questions)) {
+        const english = algorithm.questions.find(item => item.id === id);
+        if (!english) {
+            stale.push(id);
+            continue;
+        }
+        (question.overview ?? []).forEach((_, index) => {
+            if (index >= english.overview.length) {
+                stale.push(`${id}.overview[${index}]`);
+            }
+        });
+        for (const optionId of Object.keys(question.options ?? {})) {
+            if (!english.options.some(option => option.id === optionId)) {
+                stale.push(optionPath(id, optionId));
+            }
+        }
+    }
+
+    const translated = translatedTexts(texts);
+    const missing = [...englishTexts(algorithm)]
+        .filter(([path, english]) => !translated.has(path) && LETTER.test(english))
+        .map(([path]) => path);
+
+    return { stale, missing };
+}
+
+/**
+ * Texts whose English changed between `base` and `head` while their translation stayed as it was, so the
+ * translation may still say what the old English did. A language that is new in `head` has none.
+ */
+export function outdatedTexts(base: Release, head: Release, language: string): string[] {
+    const headTexts = head.texts[language];
+    const baseTexts = base.texts[language];
+    if (!headTexts || !baseTexts) {
+        return [];
+    }
+    const baseEnglish = englishTexts(base.algorithm);
+    const baseTranslated = translatedTexts(baseTexts);
+    const headTranslated = translatedTexts(headTexts);
+    return [...englishTexts(head.algorithm)]
+        .filter(([path, english]) => {
+            const before = baseEnglish.get(path);
+            return before !== undefined && before !== english
+                && headTranslated.has(path) && headTranslated.get(path) === baseTranslated.get(path);
+        })
+        .map(([path]) => path);
+}
+
+export interface TextsProblems {
+    /** Stop the change: texts for ids the algorithm does not have. */
+    errors: string[];
+    /** Do not stop it: texts that show in English, and translations of English that has since changed. */
+    warnings: string[];
+}
+
+/**
+ * How the language files match the algorithm. A text with no translation shows in English, so a missing one is
+ * a warning; a text for an id that is gone means the language file was not kept up with the algorithm.
+ */
+export function textsProblems(base: Release | null, head: Release): TextsProblems {
+    const errors: string[] = [];
+    const warnings: string[] = [];
+    for (const language of Object.keys(head.texts).sort()) {
+        const file = `data/texts/${language}.json`;
+        const { stale, missing } = textsReport(head.algorithm, head.texts[language]);
+        for (const path of stale) {
+            errors.push(`${file} has texts for ${path}, which the algorithm does not have`);
+        }
+        if (missing.length > 0) {
+            warnings.push(`Shown in English, with no translation in ${file}: ${missing.join(', ')}`);
+        }
+        for (const path of base === null ? [] : outdatedTexts(base, head, language)) {
+            warnings.push(`The English of ${path} changed, and ${file} still has the translation it had before`);
+        }
+    }
+    return { errors, warnings };
 }

@@ -4,6 +4,21 @@ Every version that moves a result has a **Results change** section, which says w
 roughly how much. Apps that use the package repeat it in their own release notes, so people know why an estimate
 they saw before has changed.
 
+## 1.1.0
+
+Nothing in the method, the data or the calculation changed, so every result is the same as in 1.0.1. Apps that
+do not ask for a language see no change at all: `ALGORITHM` and everything else that was there keep their shape
+and their English texts.
+
+- The questions in other languages. Each language is an entry point of its own,
+  `@wastechlab/life-expectancy/texts/<language>`, so an app loads only the language it shows, and
+  `localizeAlgorithm(ALGORITHM, TEXTS)` lays its texts over the English algorithm by question and option id. A
+  text a language does not have stays in English. The types `AlgorithmTexts` and `QuestionTexts` describe the
+  texts.
+- Russian is the first language, `texts/ru`.
+- The specs and `npm run check-ids` check each language against the algorithm: texts for an id the algorithm
+  does not have fail the build, and texts that show in English or whose English has changed since are reported.
+
 ## 1.0.1
 
 Nothing in the method, the data or the calculation changed, so every result is the same as in 1.0.0 and an app
