@@ -75,13 +75,14 @@ every language in a chunk of its own, and `localizeAlgorithm` lays the texts ove
 ```ts
 import { ALGORITHM, localizeAlgorithm, type Algorithm, type AlgorithmTexts } from '@wastechlab/life-expectancy';
 
-// One static path per language, so the bundler finds each one and splits it off.
-const languages: Record<string, () => Promise<{ TEXTS: AlgorithmTexts }>> = {
-    ru: () => import('@wastechlab/life-expectancy/texts/ru'),
-};
+// One static path per language, so the bundler finds each one and splits it off. A Map, unlike a plain
+// object, has no inherited keys such as "constructor" for a language code to run into.
+const languages = new Map<string, () => Promise<{ TEXTS: AlgorithmTexts }>>([
+    ['ru', () => import('@wastechlab/life-expectancy/texts/ru')],
+]);
 
 async function algorithmIn(language: string): Promise<Algorithm> {
-    const load = languages[language];
+    const load = languages.get(language);
     return load ? localizeAlgorithm(ALGORITHM, (await load()).TEXTS) : ALGORITHM;
 }
 ```

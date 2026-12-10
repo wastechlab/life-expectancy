@@ -16,8 +16,10 @@ and their English texts.
   text a language does not have stays in English. The types `AlgorithmTexts` and `QuestionTexts` describe the
   texts.
 - Russian is the first language, `texts/ru`.
-- The specs and `npm run check-ids` check each language against the algorithm: texts for an id the algorithm
-  does not have fail the build, and texts that show in English or whose English has changed since are reported.
+- The specs and `npm run check-ids` check each language against the algorithm. Texts for an id the algorithm
+  does not have, or a language removed within a major version, fail the build. Texts that show in English are
+  reported, and so is every translation whose English changed after `npm run sync-texts` recorded it.
+- `npm run build` now clears `dist` first, so the package holds nothing from an earlier build.
 
 ## 1.0.1
 

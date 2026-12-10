@@ -1,22 +1,27 @@
 import { Algorithm, AlgorithmQuestion, AlgorithmTexts, QuestionTexts } from './types.js';
 
-/** A value of a record from outside the package, never one inherited from `Object.prototype`. */
+/**
+ * A value of a record from outside the package, never one inherited from `Object.prototype`. `Object.hasOwn`
+ * would say the same, but older engines, such as Safari before 15.4, do not have it.
+ */
 function own<T>(record: Record<string, T> | undefined, key: string): T | undefined {
-    return record !== undefined && Object.hasOwn(record, key) ? record[key] : undefined;
+    return record !== undefined && Object.prototype.hasOwnProperty.call(record, key) ? record[key] : undefined;
 }
 
+/** The translation, or the English when there is none: a blank text is no translation. */
 function text(translated: unknown, english: string): string {
-    return typeof translated === 'string' && translated !== '' ? translated : english;
+    return typeof translated === 'string' && translated.trim() !== '' ? translated : english;
 }
 
+// Each object starts as a copy of the English one, so a field the algorithm gains later is carried over as well.
 function localizeQuestion(question: AlgorithmQuestion, texts: QuestionTexts | undefined): AlgorithmQuestion {
     return {
-        id: question.id,
+        ...question,
         label: text(texts?.label, question.label),
         question: text(texts?.question, question.question),
-        required: question.required,
         description: text(texts?.description, question.description),
         overview: question.overview.map((item, index) => ({
+            ...item,
             title: text(texts?.overview?.[index]?.title, item.title),
             body: text(texts?.overview?.[index]?.body, item.body),
         })),
@@ -33,6 +38,7 @@ function localizeQuestion(question: AlgorithmQuestion, texts: QuestionTexts | un
  */
 export function localizeAlgorithm(algorithm: Algorithm, texts: AlgorithmTexts): Algorithm {
     return {
+        ...algorithm,
         tobacco: { ...algorithm.tobacco },
         questions: algorithm.questions.map(question => localizeQuestion(question, own(texts.questions, question.id))),
     };

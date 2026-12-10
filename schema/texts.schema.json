@@ -15,8 +15,9 @@
   },
   "definitions": {
     "text": {
+      "description": "Not blank: a text with nothing to read is no translation.",
       "type": "string",
-      "minLength": 1
+      "pattern": "\\S"
     },
     "question": {
       "type": "object",

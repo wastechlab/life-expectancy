@@ -1,6 +1,6 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { idProblems, outdatedTexts, Release, textsProblems, textsReport } from './ids';
+import { idProblems, outdatedTexts, Release, textSources, textsProblems, textsReport } from './ids';
 import { Algorithm, AlgorithmQuestion, AlgorithmTexts } from '../src/types';
 
 const question = (id: string, ...optionIds: string[]): AlgorithmQuestion => ({
@@ -11,7 +11,7 @@ const algorithm = (...questions: AlgorithmQuestion[]): Algorithm => ({
     tobacco: { questionId: 'smokeControl', dailyOptionId: 'Daily', cigarettesQuestionId: 'cigarettesControl' },
     questions,
 });
-const release = (version: string, ...questions: AlgorithmQuestion[]): Release => ({ version, algorithm: algorithm(...questions), texts: {} });
+const release = (version: string, ...questions: AlgorithmQuestion[]): Release => ({ version, algorithm: algorithm(...questions), texts: {}, sources: {} });
 
 describe('idProblems', () => {
     const base = release('1.2.0', question('stressControl', 'Low', 'High'), question('bmiControl', '<25', '25', '44>'));
@@ -86,6 +86,13 @@ describe('textsReport', () => {
         ]);
     });
 
+    it('counts a blank text as no translation', () => {
+        const texts = complete();
+        texts.questions.bmiControl.label = '  ';
+
+        expect(textsReport(english, texts).missing).toEqual(['bmiControl.label']);
+    });
+
     it('lists texts for questions, options and overview items the algorithm does not have', () => {
         const texts = complete();
         texts.questions.sunControl = { label: 'Солнце' };
@@ -99,41 +106,52 @@ describe('textsReport', () => {
     });
 });
 
-describe('outdatedTexts', () => {
-    const withTexts = (base: Release, description: string, translation: string | undefined): Release => ({
-        ...base,
-        algorithm: algorithm({ ...question('stressControl', 'Low'), description }),
-        texts: { ru: { questions: { stressControl: translation === undefined ? {} : { description: translation } } } },
-    });
-    const before = withTexts(release('1.2.0'), 'About stress.', 'О стрессе.');
+describe('textSources and outdatedTexts', () => {
+    const english = (description: string): Algorithm => algorithm({ ...question('stressControl', 'Low', 'High'), description });
+    const texts: AlgorithmTexts = { questions: { stressControl: { description: 'О стрессе.', options: { Low: 'Низкий' } } } };
 
-    it('lists a text whose English changed while its translation did not', () => {
-        expect(outdatedTexts(before, withTexts(before, 'What stress is.', 'О стрессе.'), 'ru')).toEqual(['stressControl.description']);
-    });
-
-    it('lets the change through when the translation changed with the English', () => {
-        expect(outdatedTexts(before, withTexts(before, 'What stress is.', 'Что такое стресс.'), 'ru')).toEqual([]);
+    it('record the English of each translated text, and only of those', () => {
+        expect(textSources(english('About stress.'), texts)).toEqual({
+            'stressControl.description': 'About stress.',
+            'stressControl.options["Low"]': 'Low',
+        });
     });
 
-    it('leaves a text with no translation to the list of missing ones', () => {
-        const base = withTexts(release('1.2.0'), 'About stress.', undefined);
+    it('find nothing while the English is the one recorded', () => {
+        const sources = textSources(english('About stress.'), texts);
 
-        expect(outdatedTexts(base, withTexts(base, 'What stress is.', undefined), 'ru')).toEqual([]);
+        expect(outdatedTexts(english('About stress.'), texts, sources)).toEqual([]);
     });
 
-    it('finds nothing for a language that is new, which was translated from the English as it is now', () => {
-        const base = { ...before, texts: {} };
+    it('list a translated text whose English changed after it was recorded, on every run until it is recorded again', () => {
+        const sources = textSources(english('About stress.'), texts);
 
-        expect(outdatedTexts(base, withTexts(base, 'What stress is.', 'О стрессе.'), 'ru')).toEqual([]);
+        expect(outdatedTexts(english('What stress is.'), texts, sources)).toEqual(['stressControl.description']);
+        expect(outdatedTexts(english('What stress is.'), texts, textSources(english('What stress is.'), texts))).toEqual([]);
+    });
+
+    it('list a translated text with no recorded English, and leave an untranslated one to the missing texts', () => {
+        expect(outdatedTexts(english('About stress.'), texts, {})).toEqual(['stressControl.description', 'stressControl.options["Low"]']);
     });
 });
 
 describe('textsProblems', () => {
-    const head = (texts: AlgorithmTexts): Release => ({ ...release('1.3.0', question('stressControl', 'Low', 'High')), texts: { ru: texts } });
+    const translated: AlgorithmTexts = {
+        questions: { stressControl: { label: 'Стресс', question: 'Сколько?', description: 'О стрессе.', options: { Low: 'Низкий', High: 'Высокий' } } },
+    };
+    const head = (version: string, texts: Record<string, AlgorithmTexts>): Release => {
+        const result = { ...release(version, question('stressControl', 'Low', 'High')), texts };
+        result.sources = Object.fromEntries(Object.entries(texts).map(([language, value]) => [language, textSources(result.algorithm, value)]));
+        return result;
+    };
+
+    it('finds nothing in a complete language that matches the recorded English', () => {
+        expect(textsProblems(null, head('1.3.0', { ru: translated }))).toEqual({ errors: [], warnings: [] });
+    });
 
     it('stops texts for ids the algorithm does not have and warns about texts that show in English', () => {
-        const problems = textsProblems(null, head({
-            questions: { stressControl: { label: 'Стресс', question: 'Сколько?', description: 'О стрессе.', options: { Low: 'Низкий', Medium: 'Средний' } } },
+        const problems = textsProblems(null, head('1.3.0', {
+            ru: { questions: { stressControl: { label: 'Стресс', question: 'Сколько?', description: 'О стрессе.', options: { Low: 'Низкий', Medium: 'Средний' } } } },
         }));
 
         expect(problems).toEqual({
@@ -142,25 +160,30 @@ describe('textsProblems', () => {
         });
     });
 
-    it('warns about a translation whose English changed since the base', () => {
-        const texts: AlgorithmTexts = {
-            questions: { stressControl: { label: 'Стресс', question: 'Сколько?', description: 'О стрессе.', options: { Low: 'Низкий', High: 'Высокий' } } },
-        };
-        const base = head(texts);
-        const changed = head(texts);
+    it('warns, in one line per language, about translations whose English changed since it was recorded', () => {
+        const changed = head('1.3.0', { ru: translated });
+        changed.algorithm.questions[0].label = 'Stress level';
         changed.algorithm.questions[0].options[1].label = 'Quite high';
 
-        expect(textsProblems(base, changed)).toEqual({
-            errors: [],
-            warnings: ['The English of stressControl.options["High"] changed, and data/texts/ru.json still has the translation it had before'],
-        });
+        expect(textsProblems(null, changed).warnings).toEqual([
+            'Translated in data/texts/ru.json from English that has changed since: stressControl.label, stressControl.options["High"]. '
+            + 'Once the translations match the English, record it with npm run sync-texts -- ru',
+        ]);
+    });
+
+    it('stops a language that was removed or renamed without a new major version', () => {
+        const base = head('1.2.0', { ru: translated, pt: translated });
+
+        expect(textsProblems(base, head('1.3.0', { ru: translated, 'pt-BR': translated })).errors)
+            .toEqual(['Language "pt" was removed or renamed without a new major version; apps import it as texts/pt']);
+        expect(textsProblems(base, head('2.0.0', { ru: translated })).errors).toEqual([]);
     });
 });
 
 describe('the language files in data/texts', () => {
     const root = fileURLToPath(new URL('..', import.meta.url));
     const english: Algorithm = JSON.parse(readFileSync(`${root}data/algorithm.json`, 'utf8'));
-    const files = readdirSync(`${root}data/texts`).filter(file => file.endsWith('.json'));
+    const files = (existsSync(`${root}data/texts`) ? readdirSync(`${root}data/texts`) : []).filter(file => file.endsWith('.json'));
 
     it('include Russian', () => {
         expect(files).toContain('ru.json');

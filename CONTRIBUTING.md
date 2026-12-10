@@ -49,7 +49,7 @@ Versions follow semantic versioning.
 | Texts, labels and sources that change no number, in any language | patch |
 | A new language, function or entry point | minor |
 | Anything that moves a result, such as a weight, a new question or option, new country data or the formula | minor, with a **Results change** section in the changelog |
-| An id removed or renamed, or a change to the shape of the data or the API | major |
+| An id or a language removed or renamed, or a change to the shape of the data or the API | major |
 
 ## Translations
 
@@ -59,14 +59,20 @@ question's id: `label`, `question`, `description`, the `overview` in the order o
 of each option under the option's id. Ids, weights, sources and the tobacco rule are never translated. A new
 language needs nothing but its file: the build turns it into the entry point `texts/<language>`.
 
-A text the file does not have shows in English, so a language can be filled in a little at a time. A text with
-no letters, such as a BMI option, reads the same everywhere and needs no translation. Two checks keep a
-language in step with the English.
+A text the file does not have, or leaves blank, shows in English, so a language can be filled in a little at a
+time. A text with no letters, such as a BMI option, reads the same everywhere and needs no translation. Apps
+import a language by its name, so removing or renaming one needs a new major version, as an id does.
+
+Once a translation matches the English, `npm run sync-texts -- <language>` records the English it was made
+from in `data/texts/sources/<language>.json`. When that English changes later, the record is how the change is
+noticed, and the pull request that updates the translation records it again. Three checks keep a language in
+step with the English.
 
 - `npm test` fails when a language file has texts for a question, an option or an overview item the algorithm
   does not have.
-- `npm run check-ids` warns about the texts a language does not have. On a pull request it also warns about a
-  translation whose English changed while the translation stayed as it was.
+- `npm run check-ids` fails on the same, and on a language removed or renamed within a major version.
+- `npm run check-ids` warns about the texts a language does not have, and about every translated text whose
+  English is no longer the recorded one, on each run until the translation is brought up to date.
 
 A translation follows the Writing rules below in its own language and keeps each term the same in every
 question. Russian speaks to the reader as «вы», in lower case, in the warm, plain voice of Wastime.
@@ -106,6 +112,7 @@ npm run typecheck
 npm run build                    # the package as it is published, in dist/
 npm run golden                   # rewrite golden/results.json
 npm run check-ids -- origin/main # the id and language check CI runs on a pull request
+npm run sync-texts -- ru         # record the English the Russian texts were translated from
 ```
 
 The library code in `src/` stays free of runtime dependencies, the DOM and Node APIs, and it never reads the

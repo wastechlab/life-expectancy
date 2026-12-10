@@ -1,5 +1,5 @@
 import Ajv from 'ajv';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import algorithm from '../data/algorithm.json';
 import countries from '../data/countries.json';
@@ -7,6 +7,7 @@ import countryNames from '../data/country-names.json';
 import algorithmSchema from '../schema/algorithm.schema.json';
 import countriesSchema from '../schema/countries.schema.json';
 import countryNamesSchema from '../schema/country-names.schema.json';
+import textSourcesSchema from '../schema/text-sources.schema.json';
 import textsSchema from '../schema/texts.schema.json';
 
 // The weight of the option that hands over to the cigarettes question is null, so a weight is number or null.
@@ -33,9 +34,15 @@ describe('package data', () => {
     }
 
     const texts = fileURLToPath(new URL('../data/texts/', import.meta.url));
-    for (const file of readdirSync(texts).filter(name => name.endsWith('.json'))) {
+    for (const file of (existsSync(texts) ? readdirSync(texts) : []).filter(name => name.endsWith('.json'))) {
         it(`texts/${file} matches its schema`, () => {
             expect(schemaErrors(textsSchema, JSON.parse(readFileSync(`${texts}${file}`, 'utf8')))).toEqual([]);
+        });
+    }
+    const sources = `${texts}sources/`;
+    for (const file of (existsSync(sources) ? readdirSync(sources) : []).filter(name => name.endsWith('.json'))) {
+        it(`texts/sources/${file} matches its schema`, () => {
+            expect(schemaErrors(textSourcesSchema, JSON.parse(readFileSync(`${sources}${file}`, 'utf8')))).toEqual([]);
         });
     }
 

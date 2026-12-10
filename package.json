@@ -39,13 +39,15 @@
   ],
   "scripts": {
     "build-data": "tsx scripts/build-data.ts",
-    "build": "npm run build-data && tsc -p tsconfig.build.json",
+    "build": "npm run build-data && npm run clean && tsc -p tsconfig.build.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
     "typecheck": "npm run build-data && tsc -p tsconfig.json",
     "lint": "eslint .",
     "lint:md": "wastech-mdlint lint .",
     "test": "npm run build-data && vitest run",
     "golden": "npm run build-data && tsx scripts/golden.ts",
     "check-ids": "tsx scripts/check-ids.ts",
+    "sync-texts": "tsx scripts/sync-texts.ts",
     "build-countries": "tsx scripts/build-countries.ts",
     "prepack": "npm run build",
     "docs:view": "wastech-mdlint-viewer . --port 4182"

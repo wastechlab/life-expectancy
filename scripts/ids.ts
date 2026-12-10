@@ -11,6 +11,8 @@ export interface Release {
     version: string;
     /** Language → the texts of data/texts/<language>.json. */
     texts: Record<string, AlgorithmTexts>;
+    /** Language → the English its texts were translated from, data/texts/sources/<language>.json; see `textSources`. */
+    sources: Record<string, Record<string, string>>;
 }
 
 function major(version: string): number {
@@ -55,7 +57,7 @@ export function idProblems(base: Release | null, head: Release): string[] {
 const optionPath = (questionId: string, optionId: string): string => `${questionId}.options[${JSON.stringify(optionId)}]`;
 
 /** Every text of the algorithm, by a path such as `stressControl.overview[1].body` or `stressControl.options["Low"]`. */
-function englishTexts(algorithm: Algorithm): Map<string, string> {
+export function englishTexts(algorithm: Algorithm): Map<string, string> {
     const texts = new Map<string, string>();
     for (const question of algorithm.questions) {
         texts.set(`${question.id}.label`, question.label);
@@ -72,11 +74,11 @@ function englishTexts(algorithm: Algorithm): Map<string, string> {
     return texts;
 }
 
-/** Every text of a language, by the same paths as `englishTexts`. */
+/** Every text of a language, by the same paths as `englishTexts`. A blank text counts as no translation. */
 function translatedTexts(texts: AlgorithmTexts): Map<string, string> {
     const translated = new Map<string, string>();
     const add = (path: string, text: string | undefined): void => {
-        if (text !== undefined) {
+        if (text !== undefined && text.trim() !== '') {
             translated.set(path, text);
         }
     };
@@ -132,53 +134,68 @@ export function textsReport(algorithm: Algorithm, texts: AlgorithmTexts): TextsR
 }
 
 /**
- * Texts whose English changed between `base` and `head` while their translation stayed as it was, so the
- * translation may still say what the old English did. A language that is new in `head` has none.
+ * The English each translated text of a language is made from, by path: what `npm run sync-texts` records in
+ * data/texts/sources/<language>.json once the translation matches the English as it is now.
  */
-export function outdatedTexts(base: Release, head: Release, language: string): string[] {
-    const headTexts = head.texts[language];
-    const baseTexts = base.texts[language];
-    if (!headTexts || !baseTexts) {
-        return [];
-    }
-    const baseEnglish = englishTexts(base.algorithm);
-    const baseTranslated = translatedTexts(baseTexts);
-    const headTranslated = translatedTexts(headTexts);
-    return [...englishTexts(head.algorithm)]
-        .filter(([path, english]) => {
-            const before = baseEnglish.get(path);
-            return before !== undefined && before !== english
-                && headTranslated.has(path) && headTranslated.get(path) === baseTranslated.get(path);
-        })
+export function textSources(algorithm: Algorithm, texts: AlgorithmTexts): Record<string, string> {
+    const translated = translatedTexts(texts);
+    return Object.fromEntries([...englishTexts(algorithm)].filter(([path]) => translated.has(path)));
+}
+
+/**
+ * Translated texts whose English is no longer the English recorded in `sources`, so the translation may still
+ * say what the old English did. A translated text with no recorded English counts too. This compares with the
+ * record rather than with an earlier commit, so a text stays on the list until its translation is brought up to
+ * date and recorded again.
+ */
+export function outdatedTexts(algorithm: Algorithm, texts: AlgorithmTexts, sources: Record<string, string>): string[] {
+    const recorded = new Map(Object.entries(sources));
+    const translated = translatedTexts(texts);
+    return [...englishTexts(algorithm)]
+        .filter(([path, english]) => translated.has(path) && recorded.get(path) !== english)
         .map(([path]) => path);
 }
 
 export interface TextsProblems {
-    /** Stop the change: texts for ids the algorithm does not have. */
+    /** Stop the change: texts for ids the algorithm does not have, and a language gone within a major version. */
     errors: string[];
-    /** Do not stop it: texts that show in English, and translations of English that has since changed. */
+    /** Do not stop it: texts that show in English, and translations of English that has changed since. */
     warnings: string[];
 }
 
 /**
  * How the language files match the algorithm. A text with no translation shows in English, so a missing one is
- * a warning; a text for an id that is gone means the language file was not kept up with the algorithm.
+ * a warning; a text for an id that is gone means the language file was not kept up with the algorithm. Apps
+ * import each language by its name, so like an id a language stays within a major version.
  */
 export function textsProblems(base: Release | null, head: Release): TextsProblems {
     const errors: string[] = [];
     const warnings: string[] = [];
+
+    if (base !== null && major(head.version) <= major(base.version)) {
+        for (const language of Object.keys(base.texts).sort()) {
+            if (!Object.hasOwn(head.texts, language)) {
+                errors.push(`Language "${language}" was removed or renamed without a new major version; apps import it as texts/${language}`);
+            }
+        }
+    }
+
     for (const language of Object.keys(head.texts).sort()) {
         const file = `data/texts/${language}.json`;
-        const { stale, missing } = textsReport(head.algorithm, head.texts[language]);
+        const texts = head.texts[language];
+        const { stale, missing } = textsReport(head.algorithm, texts);
         for (const path of stale) {
             errors.push(`${file} has texts for ${path}, which the algorithm does not have`);
         }
         if (missing.length > 0) {
             warnings.push(`Shown in English, with no translation in ${file}: ${missing.join(', ')}`);
         }
-        for (const path of base === null ? [] : outdatedTexts(base, head, language)) {
-            warnings.push(`The English of ${path} changed, and ${file} still has the translation it had before`);
+        const outdated = outdatedTexts(head.algorithm, texts, head.sources[language] ?? {});
+        if (outdated.length > 0) {
+            warnings.push(`Translated in ${file} from English that has changed since: ${outdated.join(', ')}. `
+                + `Once the translations match the English, record it with npm run sync-texts -- ${language}`);
         }
     }
+
     return { errors, warnings };
 }

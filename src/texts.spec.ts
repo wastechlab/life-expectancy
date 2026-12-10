@@ -58,13 +58,22 @@ describe('localizeAlgorithm', () => {
         expect(bmi).toEqual(algorithm().questions[1]);
     });
 
-    it('keeps the English of a text the language leaves empty', () => {
-        const texts: AlgorithmTexts = { questions: { stressControl: { label: '', options: { Low: '' } } } };
+    it('keeps the English of a text the language leaves empty or blank', () => {
+        const texts: AlgorithmTexts = { questions: { stressControl: { label: '', question: ' \n', options: { Low: '  ' } } } };
 
         const [stress] = localizeAlgorithm(algorithm(), texts).questions;
 
-        expect(stress.label).toBe('Stress level');
+        expect([stress.label, stress.question]).toEqual(['Stress level', 'How much stress?']);
         expect(stress.options[0].label).toBe('Low');
+    });
+
+    it('carries over fields of the algorithm it does not translate, including ones added later', () => {
+        const english = { ...algorithm(), edition: 2 };
+        english.questions[0] = { ...english.questions[0], unit: 'level' } as typeof english.questions[0];
+
+        const localized = localizeAlgorithm(english, russian());
+
+        expect(localized).toMatchObject({ edition: 2, questions: [{ unit: 'level', label: 'Уровень стресса' }, {}] });
     });
 
     it('gives the algorithm back as it is for a language with no texts', () => {

@@ -6,7 +6,7 @@
 // that an app can load the one it shows and leave the rest out of its bundle.
 //
 //   npm run build-data
-import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -27,10 +27,12 @@ const module = [
 mkdirSync(`${root}src/generated`, { recursive: true });
 writeFileSync(`${root}src/generated/data.ts`, module);
 
-// Rebuilt from scratch, so a language whose file is gone does not linger in the package.
+// Rebuilt from scratch, so a language whose file is gone leaves no module behind; npm run build clears dist for the
+// same reason. With no data/texts at all there are no languages.
 rmSync(`${root}src/generated/texts`, { recursive: true, force: true });
 mkdirSync(`${root}src/generated/texts`);
-for (const file of readdirSync(`${root}data/texts`).filter(name => name.endsWith('.json')).sort()) {
+const textFiles = existsSync(`${root}data/texts`) ? readdirSync(`${root}data/texts`) : [];
+for (const file of textFiles.filter(name => name.endsWith('.json')).sort()) {
     const language = file.slice(0, -'.json'.length);
     if (!LANGUAGE.test(language)) {
         throw new Error(`data/texts/${file}: the file name has to be a language tag such as "ru" or "pt-BR"`);
