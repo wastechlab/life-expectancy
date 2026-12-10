@@ -2,7 +2,8 @@
 
 This page describes how the package turns a few facts about a person and ten answers into a range of ages,
 where every number in the formula comes from, and what the method cannot tell you. The code that does it is
-`src/assessment.ts`; the questions, options and weights live in `data/algorithm.json`.
+`src/assessment.ts`; the questions, options and weights live in `data/algorithm.json`. Their translations in
+`data/texts` change only the words, so the result is the same in every language.
 
 The estimate is meant for reflection. It is a rough, transparent calculation built from published averages and
 broad answers, and it says nothing certain about any one person's life.

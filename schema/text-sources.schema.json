@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "text-sources.schema.json",
+  "title": "The English a language was translated from",
+  "description": "Written by npm run sync-texts: for each translated text of data/texts/<language>.json, by a path such as stressControl.overview[1].body or stressControl.options[\"Low\"], the English it was made from. check-ids warns about every translated text whose English is no longer this one.",
+  "type": "object",
+  "additionalProperties": { "type": "string" }
+}

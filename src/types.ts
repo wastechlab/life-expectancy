@@ -52,6 +52,22 @@ export interface Algorithm {
     questions: AlgorithmQuestion[];
 }
 
+/** One question's texts in another language. A text left out stays in English. */
+export interface QuestionTexts {
+    label?: string;
+    question?: string;
+    description?: string;
+    /** In the order of the English overview, which has no ids. */
+    overview?: Partial<AlgorithmOverview>[];
+    /** Option id → label. */
+    options?: Record<string, string>;
+}
+
+/** The texts of the algorithm in one language, by question id; see `localizeAlgorithm`. */
+export interface AlgorithmTexts {
+    questions: Record<string, QuestionTexts>;
+}
+
 /** Ages in years; `currentAge` is the age the range was measured from. */
 export interface AssessmentRange {
     minAge: number;

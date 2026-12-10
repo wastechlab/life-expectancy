@@ -11,7 +11,7 @@ body:
     id: where
     attributes:
       label: Where
-      description: The question, answer or page the text is on.
+      description: The question, answer or page the text is on, and the language if it is not English.
       placeholder: Stress level, the description
     validations:
       required: true

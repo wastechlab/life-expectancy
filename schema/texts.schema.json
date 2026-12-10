@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "texts.schema.json",
+  "title": "Texts of the algorithm in one language",
+  "description": "The questions and options of data/algorithm.json in the language the file is named after, by question and option id. A text left out stays in English. Ids, weights, sources and the tobacco rule are never translated.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["questions"],
+  "properties": {
+    "questions": {
+      "description": "Question id → that question's texts.",
+      "type": "object",
+      "additionalProperties": { "$ref": "#/definitions/question" }
+    }
+  },
+  "definitions": {
+    "text": {
+      "description": "Not blank: a text with nothing to read is no translation.",
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "label": { "$ref": "#/definitions/text" },
+        "question": { "$ref": "#/definitions/text" },
+        "description": { "$ref": "#/definitions/text" },
+        "overview": {
+          "description": "In the order of the English overview, which has no ids.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "title": { "$ref": "#/definitions/text" },
+              "body": { "$ref": "#/definitions/text" }
+            }
+          }
+        },
+        "options": {
+          "description": "Option id → label.",
+          "type": "object",
+          "additionalProperties": { "$ref": "#/definitions/text" }
+        }
+      }
+    }
+  }
+}

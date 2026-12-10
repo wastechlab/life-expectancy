@@ -1,6 +1,6 @@
 {
   "name": "@wastechlab/life-expectancy",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Life expectancy calculator: the method, the answer weights and a country table from UN World Population Prospects 2024, as pure TypeScript functions and open data.",
   "keywords": [
     "life expectancy",
@@ -23,6 +23,10 @@
     ".": {
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
+    },
+    "./texts/*": {
+      "types": "./dist/generated/texts/*.d.ts",
+      "default": "./dist/generated/texts/*.js"
     }
   },
   "types": "./dist/index.d.ts",
@@ -35,13 +39,15 @@
   ],
   "scripts": {
     "build-data": "tsx scripts/build-data.ts",
-    "build": "npm run build-data && tsc -p tsconfig.build.json",
+    "build": "npm run build-data && npm run clean && tsc -p tsconfig.build.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
     "typecheck": "npm run build-data && tsc -p tsconfig.json",
     "lint": "eslint .",
     "lint:md": "wastech-mdlint lint .",
     "test": "npm run build-data && vitest run",
     "golden": "npm run build-data && tsx scripts/golden.ts",
     "check-ids": "tsx scripts/check-ids.ts",
+    "sync-texts": "tsx scripts/sync-texts.ts",
     "build-countries": "tsx scripts/build-countries.ts",
     "prepack": "npm run build",
     "docs:view": "wastech-mdlint-viewer . --port 4182"

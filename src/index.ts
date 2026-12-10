@@ -2,6 +2,7 @@ export type * from './types.js';
 export type { MetricMeasure, ImperialMeasure, Limit } from './bmi.js';
 export type { OwnExpectancyProblem } from './inputs.js';
 export { ALGORITHM, COUNTRIES } from './data.js';
+export { localizeAlgorithm } from './texts.js';
 export { assess } from './assessment.js';
 export { ageAt, futureDates } from './dates.js';
 export { cigarettesActive } from './tobacco.js';
