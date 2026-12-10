@@ -3,7 +3,7 @@
 
   // A scan skips dot-directories unless they are named, and these two are read every time: the pull request template by
   // every contributor, the agent rules by every coding agent.
-  "include": ["./*.{md,mdx}", ".github/**/*.{md,mdx}", ".agents/**/*.{md,mdx}"],
+  "include": ["./*.{md,mdx}", "research/**/*.{md,mdx}", ".github/**/*.{md,mdx}", ".agents/**/*.{md,mdx}"],
 
   "respectGitignore": true,
 

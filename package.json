@@ -44,13 +44,15 @@
     "check-ids": "tsx scripts/check-ids.ts",
     "build-countries": "tsx scripts/build-countries.ts",
     "prepack": "npm run build",
-    "docs:view": "wastech-mdlint-viewer"
+    "docs:view": "wastech-mdlint-viewer . --port 4182"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.19.4",
-    "@wastech-mdlint/cli": "^0.5.0",
-    "@wastech-mdlint/viewer": "^0.5.0",
+    "@wastech-mdlint/cli": "0.6.2",
+    "@wastech-mdlint/core": "0.6.2",
+    "@wastech-mdlint/mcp-server": "0.6.2",
+    "@wastech-mdlint/viewer": "0.6.2",
     "ajv": "^8.20.0",
     "eslint": "^10.16.0",
     "globals": "^17.14.0",
