@@ -4,7 +4,8 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig(
-    { ignores: ['dist/', 'src/generated/'] },
+    // .agents and .claude hold the skills installed from wastech-skills: vendored, linted in their own repository.
+    { ignores: ['dist/', 'src/generated/', '.agents/', '.claude/'] },
     js.configs.recommended,
     tseslint.configs.recommended,
     {
