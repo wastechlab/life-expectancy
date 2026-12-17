@@ -5,6 +5,10 @@
   // every contributor, the agent rules by every coding agent.
   "include": ["./*.{md,mdx}", "research/**/*.{md,mdx}", ".github/**/*.{md,mdx}", ".agents/**/*.{md,mdx}"],
 
+  // The skills installed from wastech-skills (`npx skills`, pinned in skills-lock.json) are vendored: never edited here,
+  // linted once in their own repository, and their templates hold placeholder links on purpose. The agent rules stay in.
+  "exclude": [".agents/skills/**"],
+
   "respectGitignore": true,
 
   "rules": [

@@ -7,3 +7,6 @@ coverage/
 WPP2024_*.csv*
 
 research/
+# Task specs (spec-task) and parked tasks (park) stay on the maintainer's machine, like research.
+docs/tasks/
+docs/backlog/
