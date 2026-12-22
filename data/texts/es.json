@@ -1,0 +1,265 @@
+{
+  "questions": {
+    "agingWellControl": {
+      "label": "Tu forma de ver la vejez",
+      "question": "¿Piensas en hacerte mayor con esperanza o con inquietud?",
+      "description": "Lo que sientes ante el paso de los años no influye solo en tu ánimo. La vejez que imaginas suele influir en los hábitos que adoptas y en las decisiones que tomas por el camino.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "Las investigaciones lo muestran una y otra vez: la vejez que esperas influye de verdad en la que llegas a vivir. Quien mira hacia delante con algo de esperanza suele cuidarse de otra manera que quien, sin decirlo, se prepara para ir a peor."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Ver la vejez con esperanza se ha relacionado con menos estrés y, en más de un estudio de larga duración, con más años de vida. Una visión más sombría suele alimentar el estrés y alejarnos poco a poco de lo que nos hace bien."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Esta forma de ver los años aparece en lo cotidiano: en si sigues aprendiendo cosas nuevas o vas perdiendo el impulso sin darte cuenta. Cuando esperas años buenos, sueles tener más ganas de poner algo de tu parte."
+        }
+      ],
+      "options": {
+        "I'm very optimistic": "Soy muy optimista",
+        "I feel I'm aging well": "Siento que envejezco bien",
+        "I'm cautiously optimistic": "Soy optimista con cautela",
+        "I feel neutral about aging": "Ni optimista ni pesimista",
+        "I'm somewhat pessimistic": "Soy algo pesimista",
+        "I'm dreading my older years": "Me da miedo la vejez",
+        "I'm very pessimistic": "Soy muy pesimista"
+      }
+    },
+    "bmiControl": {
+      "label": "Elige tu IMC",
+      "question": "¿Cuál es tu IMC (índice de masa corporal)?",
+      "description": "El IMC es un número aproximado que relaciona tu estatura con tu peso y da una idea de cuánta grasa hay en tu cuerpo. Es una medida tosca, pero sirve como punto de partida para ver si tu peso está en proporción con tu estatura.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "El IMC muestra de un vistazo cómo está tu peso en relación con tu estatura, y sigue siendo una pista temprana bastante fiable sobre los riesgos para la salud ligados al peso."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Mantener el peso en un rango saludable reduce la probabilidad de las principales enfermedades crónicas, y se nota también en lo fácil que te resulta moverte en un día cualquiera."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Cuando el peso queda muy fuera del rango saludable, suele notarse en la resistencia y en la frecuencia con la que aparecen pequeños problemas de salud a lo largo de los años."
+        }
+      ]
+    },
+    "stressControl": {
+      "label": "Nivel de estrés",
+      "question": "¿Qué nivel de estrés has tenido en el último año?",
+      "description": "El estrés es la forma en que el cuerpo y la mente se preparan para aguantar la presión. Un momento breve no suele hacer daño, pero cuando no afloja nunca, desgasta el cuerpo y también la mente. Por eso vale la pena medirlo con honestidad.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "El estrés que nunca afloja aumenta la probabilidad de problemas serios más adelante, tanto del corazón como de la mente. Reconocer en qué punto estás es el primer paso para aliviarlo."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Muchas enfermedades ligadas al estilo de vida tienen que ver con el estrés, y si no hablas de él, un riesgo real queda oculto. Mirarlo tal como es te permite saber si ha llegado el momento de hacer algo."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "El estrés rara vez se queda en su sitio. Si no se atiende, se cuela en el sueño y en la paciencia, y poco a poco te deja con menos energía para la gente que te rodea, hasta que un día acaba en agotamiento."
+        }
+      ],
+      "options": {
+        "Very Low": "Muy bajo",
+        "Low": "Bajo",
+        "Moderately Low": "Más bien bajo",
+        "Medium": "Medio",
+        "Moderately High": "Más bien alto",
+        "High": "Alto",
+        "Very High": "Muy alto"
+      }
+    },
+    "sleepControl": {
+      "label": "Sueño",
+      "question": "¿Cómo duermes últimamente?",
+      "description": "El sueño marca el tono de todo lo demás. Después de un buen descanso el día se siente distinto; después de una mala noche, lo notas tanto en el cuerpo como en el ánimo.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "Cuando duermes bien, el cuerpo se repara durante toda la noche: el ánimo se equilibra y recuperas la energía que necesitarás al día siguiente. Solo por eso ya vale la pena preguntarlo."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Dormir lo suficiente, noche tras noche, es de lo mejor que puedes hacer por tu salud. Ayuda a regular las defensas y el estrés y, a la larga, frena las enfermedades que acortan la vida."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Unas cuantas malas noches son difíciles de disimular. Por la tarde ya flaquean la concentración y la paciencia, y los pequeños errores empiezan a sumarse. Si has dormido bien, un día idéntico se hace mucho más llevadero."
+        }
+      ],
+      "options": {
+        "Very good": "Muy bien",
+        "Good": "Bien",
+        "It could be better": "Podría dormir mejor",
+        "It varies": "Depende de la noche",
+        "Very bad": "Muy mal"
+      }
+    },
+    "smokeControl": {
+      "label": "Consumo de tabaco",
+      "question": "¿Con qué frecuencia consumes tabaco, en cualquiera de sus formas?",
+      "description": "La frecuencia con la que el tabaco aparece en tus días dice mucho de la carga que soportan los pulmones y el corazón, y de tu salud en general.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "El tabaco sigue siendo la principal causa de enfermedades evitables. Saber con qué frecuencia está en tu día nos indica cuánto daño se va acumulando poco a poco."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "La cantidad de tabaco que consumes, y desde hace cuánto, cambia el cálculo más que casi todo lo demás que preguntamos aquí. Cuanto más clara sea esa imagen, más honesta será la estimación que podamos darte."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "El consumo habitual suele notarse mucho antes de cualquier diagnóstico: te falta el aire con más facilidad y la energía te dura menos que antes."
+        }
+      ],
+      "options": {
+        "Rarely or never": "Rara vez o nunca",
+        "Sometimes": "A veces",
+        "Not daily, but often": "A menudo, pero no cada día",
+        "Daily": "Cada día"
+      }
+    },
+    "cigarettesControl": {
+      "label": "Cigarrillos al día",
+      "question": "¿Cuántos cigarrillos fumas al día?",
+      "description": "La cantidad diaria es una de las medidas más directas que tenemos de cómo influye el tabaco en tu salud y en los años que vienen.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "Entre todo lo que acorta la vida y todavía se puede cambiar, fumar es de lo que más pesa. La cantidad diaria nos dice cuánto está afectando ahora mismo a los pulmones y al corazón."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Cada cigarrillo más al día aumenta un poco el riesgo de las enfermedades que acortan la vida. A veces, ver ese número tal como es ayuda a decidirse a fumar menos."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Además del riesgo a largo plazo, fumar mucho a diario se siente en el momento: baja la resistencia y la mente se nubla un poco, porque al cuerpo le llega menos oxígeno."
+        }
+      ],
+      "options": {
+        "None": "Ninguno",
+        "1 cigarette to half a pack": "Hasta media cajetilla",
+        "From half a pack to 1 pack": "Entre media y 1 cajetilla",
+        "1 and a half packs": "1 cajetilla y media",
+        "2 packs": "2 cajetillas",
+        "3 or more packs": "3 cajetillas o más"
+      }
+    },
+    "physicalControl": {
+      "label": "Ejercicio físico",
+      "question": "¿Con qué frecuencia haces ejercicio?",
+      "description": "Ejercicio es todo lo que te acelera el corazón y pone a trabajar los músculos. Cuando es constante, pocas cosas hacen tanto por el cuerpo y el ánimo a la vez.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "La regularidad con la que te mueves es una de las señales más claras de cómo irán probablemente los próximos años. Aquí la constancia importa más que la intensidad, y por eso preguntamos por la frecuencia."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Moverte con regularidad ayuda a controlar el peso y a mantener a raya las enfermedades que acortan la vida. Además, alivia el estrés y te ayuda a dormir mejor."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "El resultado se ve en los días corrientes: la energía es más estable y la cabeza está más despejada que cuando te mueves poco."
+        }
+      ],
+      "options": {
+        "Daily": "Cada día",
+        "Weekly": "Cada semana",
+        "Monthly": "Cada mes",
+        "I do not": "No hago ejercicio"
+      }
+    },
+    "airControl": {
+      "label": "Calidad del aire",
+      "question": "¿Cómo es la calidad del aire donde vives?",
+      "description": "Es fácil dejar de notar el aire que respiras todo el día, todos los días. Pero su calidad en el lugar donde vives va contando, poco a poco, a lo largo de toda la vida.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "El lugar donde vives influye en tu salud, igual que tu forma de vivir. Si respiras mucha contaminación año tras año, el riesgo de tener problemas sube, aunque te cuides en todo lo demás."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Respirar aire sucio de forma continua provoca y agrava enfermedades que acortan la vida, porque va afectando poco a poco a los pulmones y al corazón. Tenerlo en cuenta acerca la estimación a tu vida real."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Puede que lo sientas antes de saber qué es: una tos que no se va o, en los peores días, menos resistencia de lo normal."
+        }
+      ],
+      "options": {
+        "Very Good (no smog)": "Muy buena (sin smog)",
+        "Good": "Buena",
+        "Moderately Good": "Más bien buena",
+        "Average": "Ni buena ni mala",
+        "Moderately Bad": "Más bien mala",
+        "Bad": "Mala",
+        "Very Bad (lots of smog)": "Muy mala (mucho smog)"
+      }
+    },
+    "alcoholControl": {
+      "label": "Consumo de alcohol",
+      "question": "¿Con qué frecuencia bebes alcohol?",
+      "description": "Vale la pena mirar con honestidad con qué frecuencia bebes y cuánto. La costumbre dice más del efecto en tu salud que una noche aislada.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "El alcohol influye en la salud y en los años de vida de maneras fáciles de subestimar. Si sabemos cuánto bebes y con qué frecuencia, podemos darle su justo peso en vez de adivinar."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Cuando se pasa de la copa ocasional, beber empieza a tener un precio: primero en el cuerpo y, al poco tiempo, en el ánimo y en la gente que te rodea. Cuanto más se bebe, más sube ese precio."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Aunque no se beba mucho, el alcohol resta algo de nitidez a los días: la memoria y la concentración se resienten un poco, y no siempre lo notas hasta que el efecto se ha ido acumulando."
+        }
+      ],
+      "options": {
+        "Never": "Nunca",
+        "Once a Month": "1 vez al mes",
+        "2-4 Times per Month": "De 2 a 4 veces al mes",
+        "2 Times a Week": "2 veces a la semana",
+        "Daily": "Cada día",
+        "Several times a day": "Varias veces al día"
+      }
+    },
+    "dietControl": {
+      "label": "Calidad de la alimentación",
+      "question": "¿Cómo dirías que es tu alimentación?",
+      "description": "Es una oportunidad para mirar con calma cómo comes la mayoría de los días. Lo que acaba en tu plato alimenta tu energía de ahora y tu salud durante años.",
+      "overview": [
+        {
+          "title": "Por qué lo preguntamos",
+          "body": "Lo que comes día tras día es una de las pocas cosas que influyen en tu salud y que de verdad están en tus manos. Reconocer cómo están las cosas es el primer paso para cambiarlas."
+        },
+        {
+          "title": "Por qué importa",
+          "body": "Comer bien hace más que mantener el cuerpo en marcha. Da estabilidad al ánimo y claridad a la mente y, con los años, frena las enfermedades que van acortando la vida poco a poco."
+        },
+        {
+          "title": "Cómo se nota",
+          "body": "Si comes bien durante bastante tiempo, lo notas en lo pequeño: una energía más estable y la cabeza más despejada por la tarde. Y, de paso, ese mismo hábito cuida tu peso y tus defensas."
+        }
+      ],
+      "options": {
+        "Excellent": "Excelente",
+        "Good": "Buena",
+        "Moderately Good": "Más bien buena",
+        "Average": "Ni buena ni mala",
+        "Moderately Bad": "Más bien mala",
+        "Bad": "Mala",
+        "Terrible": "Muy mala"
+      }
+    }
+  }
+}

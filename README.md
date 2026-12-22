@@ -94,7 +94,12 @@ by its code, for instance with `Intl.DisplayNames`.
 
 | Language | Entry point |
 | --- | --- |
+| French | `@wastechlab/life-expectancy/texts/fr` |
+| German | `@wastechlab/life-expectancy/texts/de` |
+| Polish | `@wastechlab/life-expectancy/texts/pl` |
+| Portuguese (Brazil) | `@wastechlab/life-expectancy/texts/pt-BR` |
 | Russian | `@wastechlab/life-expectancy/texts/ru` |
+| Spanish | `@wastechlab/life-expectancy/texts/es` |
 
 The entry points are declared in the `exports` of `package.json`, so the resolver has to read them. Webpack 5,
 Vite, esbuild and Metro with package exports on (the default since React Native 0.79) do, and so does

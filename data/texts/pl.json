@@ -1,0 +1,265 @@
+{
+  "questions": {
+    "agingWellControl": {
+      "label": "Spojrzenie na starość",
+      "question": "Czy myślisz o starości z nadzieją, czy z niepokojem?",
+      "description": "To, co czujesz na myśl o starzeniu się, wpływa nie tylko na nastrój. Od tego, jak wyobrażasz sobie starość, często zależą nawyki i decyzje w latach, które do niej prowadzą.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "Badania raz po raz pokazują, że to, jak wyobrażasz sobie starość, naprawdę wpływa na to, jaka ona będzie. Kto patrzy przed siebie z pewną nadzieją, zwykle dba o siebie inaczej niż ktoś, kto w duchu nastawia się, że będzie już tylko gorzej."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Pogodne spojrzenie na starość wiąże się z mniejszym stresem, a w niejednym wieloletnim badaniu także z dłuższym życiem. Ponure myśli zwykle podsycają stres i powoli oddalają od tego, co pomaga zachować zdrowie."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "To podejście widać w zwykłych wyborach, choćby w tym, czy nadal uczysz się czegoś nowego, czy powoli odpuszczasz. Gdy spodziewasz się dobrych lat, chętniej o nie dbasz."
+        }
+      ],
+      "options": {
+        "I'm very optimistic": "Z dużym optymizmem",
+        "I feel I'm aging well": "Czuję, że starzeję się dobrze",
+        "I'm cautiously optimistic": "Z ostrożnym optymizmem",
+        "I feel neutral about aging": "Neutralnie",
+        "I'm somewhat pessimistic": "Z lekkim pesymizmem",
+        "I'm dreading my older years": "Z lękiem",
+        "I'm very pessimistic": "Z dużym pesymizmem"
+      }
+    },
+    "bmiControl": {
+      "label": "Twoje BMI",
+      "question": "Jakie masz BMI (wskaźnik masy ciała)?",
+      "description": "BMI to przybliżona liczba: zestawia wzrost z wagą i podpowiada, jaką część ciała stanowi tłuszcz. To mało dokładna miara, ale na początek wystarczy, żeby zobaczyć, jak twoja waga ma się do wzrostu.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "BMI szybko pokazuje, jak twoja waga ma się do wzrostu. To wciąż jedna z pewniejszych wczesnych wskazówek, czy waga może szkodzić zdrowiu."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Waga w zdrowych granicach zmniejsza ryzyko poważnych chorób przewlekłych. Czuć ją też na co dzień: po prostu łatwiej się ruszać."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Gdy waga mocno wykracza poza zdrowe granice, zwykle odbija się to na kondycji i na tym, jak często z biegiem lat pojawiają się drobne kłopoty ze zdrowiem."
+        }
+      ]
+    },
+    "stressControl": {
+      "label": "Poziom stresu",
+      "question": "Jaki był twój poziom stresu przez ostatni rok?",
+      "description": "Stres to sposób, w jaki ciało i umysł bronią się przed presją. Krótki stres raczej nie szkodzi, ale taki, który nie odpuszcza, męczy i ciało, i umysł. Dlatego warto szczerze go ocenić.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "Stres, który nie mija, zwiększa ryzyko poważnych kłopotów w przyszłości, i z sercem, i z psychiką. Żeby go zmniejszyć, dobrze najpierw zobaczyć, jak jest teraz."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Stres stoi za tak wieloma chorobami związanymi ze stylem życia, że gdy się o nim nie mówi, łatwo przeoczyć prawdziwe ryzyko. Gdy spokojnie go ocenisz, zobaczysz, czy pora coś zmienić."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Stres rzadko zostaje w jednym miejscu. Gdy nic się z nim nie robi, psuje sen, odbiera cierpliwość i siły, które zostają dla bliskich, a któregoś dnia może skończyć się wypaleniem."
+        }
+      ],
+      "options": {
+        "Very Low": "Bardzo niski",
+        "Low": "Niski",
+        "Moderately Low": "Raczej niski",
+        "Medium": "Średni",
+        "Moderately High": "Raczej wysoki",
+        "High": "Wysoki",
+        "Very High": "Bardzo wysoki"
+      }
+    },
+    "sleepControl": {
+      "label": "Sen",
+      "question": "Jak ostatnio sypiasz?",
+      "description": "Sen nadaje ton całej reszcie. Po dobrej nocy dzień wygląda inaczej, a po złej czuć to i w ciele, i w nastroju.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "Gdy dobrze śpisz, organizm regeneruje się przez całą noc, nastrój się wyrównuje i masz energię na następny dzień. Już dlatego warto o sen zapytać."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Wystarczająco dużo snu, noc po nocy, to jedna z najlepszych rzeczy, jakie możesz zrobić dla zdrowia. Sen wspiera odporność, pomaga radzić sobie ze stresem, a na dłuższą metę zmniejsza ryzyko chorób, które skracają życie."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Kilka ciężkich nocy trudno ukryć. Po południu trudniej się skupić, brakuje cierpliwości i przybywa drobnych pomyłek. Po dobrze przespanej nocy taki sam dzień wydaje się o wiele lżejszy."
+        }
+      ],
+      "options": {
+        "Very good": "Bardzo dobrze",
+        "Good": "Dobrze",
+        "It could be better": "Mogłoby być lepiej",
+        "It varies": "Różnie",
+        "Very bad": "Bardzo źle"
+      }
+    },
+    "smokeControl": {
+      "label": "Tytoń",
+      "question": "Jak często palisz lub używasz tytoniu w innej postaci?",
+      "description": "To, jak często sięgasz po tytoń, dużo mówi o obciążeniu płuc i serca, a także o zdrowiu w ogóle.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "Tytoń to wciąż główna przyczyna chorób, którym można zapobiec. Gdy wiemy, jak często po niego sięgasz, wiemy też, ile szkód z czasem się zbiera."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "To, ile tytoniu używasz i od jak dawna, zmienia wynik bardziej niż prawie wszystko inne w tym obliczeniu. Im dokładniejszy ten obraz, tym uczciwsze oszacowanie możemy ci pokazać."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Kto regularnie używa tytoniu, zwykle czuje to na długo przed diagnozą: oddech robi się krótszy, a siły kończą się szybciej niż dawniej."
+        }
+      ],
+      "options": {
+        "Rarely or never": "Rzadko lub nigdy",
+        "Sometimes": "Czasami",
+        "Not daily, but often": "Nie codziennie, ale często",
+        "Daily": "Codziennie"
+      }
+    },
+    "cigarettesControl": {
+      "label": "Liczba papierosów dziennie",
+      "question": "Ile papierosów dziennie palisz?",
+      "description": "Liczba papierosów dziennie to jedna z najbardziej bezpośrednich miar tego, jak tytoń wpływa na twoje zdrowie i na lata przed tobą.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "Wśród rzeczy, które skracają życie, a które wciąż można zmienić, palenie jest blisko pierwszego miejsca. Liczba papierosów dziennie pokazuje, jak mocno obciąża ono teraz płuca i serce."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Każdy dodatkowy papieros dziennie odrobinę zwiększa ryzyko chorób, które skracają życie. Czasem wystarczy zobaczyć tę liczbę czarno na białym, żeby zacząć palić mniej."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Poza ryzykiem na lata dużą liczbę papierosów dziennie czuć też od razu: szybciej łapie zadyszka i trochę trudniej się skupić, bo organizm dostaje mniej tlenu."
+        }
+      ],
+      "options": {
+        "None": "Ani jednego",
+        "1 cigarette to half a pack": "Od 1 papierosa do pół paczki",
+        "From half a pack to 1 pack": "Od pół paczki do 1 paczki",
+        "1 and a half packs": "Półtorej paczki",
+        "2 packs": "2 paczki",
+        "3 or more packs": "3 paczki lub więcej"
+      }
+    },
+    "physicalControl": {
+      "label": "Aktywność fizyczna",
+      "question": "Jak często ćwiczysz lub dużo się ruszasz?",
+      "description": "Liczy się wszystko, co przyspiesza tętno i angażuje mięśnie. Niewiele rzeczy tak dobrze służy naraz ciału i nastrojowi jak regularny ruch.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "To, jak regularnie się ruszasz, jest jednym z najwyraźniejszych sygnałów, jak mogą wyglądać najbliższe lata. Regularność znaczy tu więcej niż intensywność, dlatego pytamy, jak często to robisz."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Regularny ruch pomaga utrzymać wagę i zmniejsza ryzyko chorób, które skracają życie. Przy okazji łagodzi stres i daje lepszy sen."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Efekty czuć w zwykłe dni: energia jest równiejsza, a myśli jaśniejsze niż przy ciągłym siedzeniu."
+        }
+      ],
+      "options": {
+        "Daily": "Codziennie",
+        "Weekly": "Co tydzień",
+        "Monthly": "Co miesiąc",
+        "I do not": "Wcale"
+      }
+    },
+    "airControl": {
+      "label": "Jakość powietrza",
+      "question": "Jakie jest powietrze tam, gdzie mieszkasz?",
+      "description": "Powietrze, którym oddychasz dzień w dzień, łatwo przestać zauważać. A to, jak czyste jest w twojej okolicy, z latami coraz bardziej odbija się na zdrowiu.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "To, gdzie mieszkasz, wpływa na zdrowie tak samo jak to, jak żyjesz. Gdy rok po roku oddycha się mocno zanieczyszczonym powietrzem, ryzyko kłopotów rośnie, nawet jeśli cała reszta jest w porządku."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Stały kontakt z brudnym powietrzem wywołuje i zaostrza choroby, które skracają życie, bo po trochu działa na płuca i serce. Gdy to uwzględnimy, oszacowanie będzie bliższe twojemu życiu."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Czasem czuć to, zanim da się to nazwać: kaszel, który nie chce przejść, albo trochę słabsza kondycja w najgorsze dni."
+        }
+      ],
+      "options": {
+        "Very Good (no smog)": "Bardzo dobre (bez smogu)",
+        "Good": "Dobre",
+        "Moderately Good": "Raczej dobre",
+        "Average": "Przeciętne",
+        "Moderately Bad": "Raczej złe",
+        "Bad": "Złe",
+        "Very Bad (lots of smog)": "Bardzo złe (dużo smogu)"
+      }
+    },
+    "alcoholControl": {
+      "label": "Alkohol",
+      "question": "Jak często zwykle pijesz alkohol?",
+      "description": "Warto szczerze przyjrzeć się temu, jak często i ile pijesz. To, jak jest zwykle, mówi o wpływie na zdrowie więcej niż jakikolwiek pojedynczy wieczór.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "Alkohol wpływa na zdrowie i długość życia w sposób, którego łatwo nie docenić. Gdy wiemy, ile i jak często pijesz, możemy uczciwie to uwzględnić, zamiast zgadywać."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Gdy pije się więcej niż kieliszek od czasu do czasu, zaczyna być widać skutki: najpierw w ciele, a niedługo potem w nastroju i w relacjach z ludźmi wokół. Im więcej alkoholu, tym szybciej te skutki narastają."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Nawet gdy nie pije się dużo, alkohol trochę przytępia: pamięć i skupienie słabną, a zauważa się to czasem dopiero po dłuższym czasie."
+        }
+      ],
+      "options": {
+        "Never": "Nigdy",
+        "Once a Month": "Raz w miesiącu",
+        "2-4 Times per Month": "2–4 razy w miesiącu",
+        "2 Times a Week": "2 razy w tygodniu",
+        "Daily": "Codziennie",
+        "Several times a day": "Kilka razy dziennie"
+      }
+    },
+    "dietControl": {
+      "label": "Odżywianie",
+      "question": "Tak szczerze, jak się odżywiasz?",
+      "description": "To okazja, żeby spokojnie spojrzeć na to, jak jesz na co dzień. To, co trafia na talerz, daje ci energię teraz i służy zdrowiu przez następne lata.",
+      "overview": [
+        {
+          "title": "Dlaczego pytamy",
+          "body": "To, jak jesz dzień po dniu, to jedna z niewielu rzeczy wpływających na zdrowie, które naprawdę masz w swoich rękach. Żeby coś zmienić, dobrze najpierw zobaczyć, jak jest teraz."
+        },
+        {
+          "title": "Dlaczego to ważne",
+          "body": "Dobre jedzenie to dla ciała coś więcej niż paliwo. Pomaga zachować równy nastrój i jasność myślenia, a z biegiem lat zmniejsza ryzyko chorób, które skracają życie."
+        },
+        {
+          "title": "Jak to widać na co dzień",
+          "body": "Gdy od dłuższego czasu dobrze się odżywiasz, czuć to w drobiazgach: energia jest równiejsza, a myśli jaśniejsze przez całe popołudnie. Ten sam nawyk pomaga też utrzymać wagę i odporność."
+        }
+      ],
+      "options": {
+        "Excellent": "Bardzo dobrze",
+        "Good": "Dobrze",
+        "Moderately Good": "Raczej dobrze",
+        "Average": "Przeciętnie",
+        "Moderately Bad": "Raczej źle",
+        "Bad": "Źle",
+        "Terrible": "Bardzo źle"
+      }
+    }
+  }
+}

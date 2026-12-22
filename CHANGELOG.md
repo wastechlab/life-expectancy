@@ -4,6 +4,15 @@ Every version that moves a result has a **Results change** section, which says w
 roughly how much. Apps that use the package repeat it in their own release notes, so people know why an estimate
 they saw before has changed.
 
+## 1.2.0
+
+Nothing in the method, the data or the calculation changed, so every result is the same as in 1.1.0. Apps that
+do not ask for one of the new languages see no change.
+
+- The questions in five more languages: Spanish `texts/es`, Portuguese of Brazil `texts/pt-BR`, Polish
+  `texts/pl`, French `texts/fr` and German `texts/de`. All of them are drafts awaiting the maintainer's review.
+- Four Russian answers about aging are shorter, so that they fit their field on a phone.
+
 ## 1.1.0
 
 Nothing in the method, the data or the calculation changed, so every result is the same as in 1.0.1. Apps that
