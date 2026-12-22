@@ -370,7 +370,7 @@
         },
         {
           "title": "Why it matters",
-          "body": "How much you use and how long you have moves the numbers more than almost anything else here. The clearer that picture, the more honest the estimate we can hand back."
+          "body": "How much you use and how long you have matters a great deal for your health. The clearer that picture, the more honest the estimate we can hand back."
         },
         {
           "title": "How it shows up",
@@ -609,7 +609,7 @@
     {
       "id": "alcoholControl",
       "label": "Alcohol consumption",
-      "question": "How much do you usually drink?",
+      "question": "How often do you usually drink alcohol?",
       "required": true,
       "description": "How often and how much you drink is worth looking at honestly. The pattern says more about the effect on your health than any single night does.",
       "overview": [

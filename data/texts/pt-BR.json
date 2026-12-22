@@ -1,0 +1,265 @@
+{
+  "questions": {
+    "agingWellControl": {
+      "label": "Sua forma de ver a velhice",
+      "question": "Você pensa em envelhecer com esperança ou com apreensão?",
+      "description": "O que você sente sobre o passar dos anos não mexe só com o humor. O que você espera da velhice costuma influenciar os hábitos e as escolhas que faz pelo caminho.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "As pesquisas mostram repetidas vezes: o que você espera do envelhecimento influencia de verdade como ele vai ser. Quem olha para a frente com alguma esperança costuma se cuidar de um jeito diferente de quem, sem dizer, se prepara para o pior."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Ver o envelhecimento com esperança já foi associado a menos estresse e, em mais de um estudo de longa duração, a mais anos de vida. Um olhar mais sombrio costuma alimentar o estresse e, aos poucos, afastar a gente do que faz bem."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Esse olhar aparece no dia a dia: em continuar aprendendo coisas novas ou ir perdendo o ritmo sem perceber. Quando você espera anos bons, costuma ter mais vontade de investir neles."
+        }
+      ],
+      "options": {
+        "I'm very optimistic": "Sou muito otimista",
+        "I feel I'm aging well": "Sinto que envelheço bem",
+        "I'm cautiously optimistic": "Sou otimista com cautela",
+        "I feel neutral about aging": "Nem otimista nem pessimista",
+        "I'm somewhat pessimistic": "Sou um pouco pessimista",
+        "I'm dreading my older years": "Tenho medo da velhice",
+        "I'm very pessimistic": "Sou muito pessimista"
+      }
+    },
+    "bmiControl": {
+      "label": "Escolha seu IMC",
+      "question": "Qual é o seu IMC (índice de massa corporal)?",
+      "description": "O IMC é um número que relaciona a altura com o peso e dá uma ideia de quanto do corpo é gordura. É uma medida bem aproximada, mas serve como ponto de partida para ver se o seu peso está proporcional à altura.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "O IMC mostra rapidamente como está o seu peso em relação à altura, e continua sendo uma pista inicial bastante confiável sobre os riscos à saúde ligados ao peso."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Manter o peso numa faixa saudável diminui a chance das principais doenças crônicas, e isso também aparece na facilidade com que você se movimenta num dia comum."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Quando o peso fica bem fora da faixa saudável, isso costuma aparecer no fôlego e na frequência com que surgem pequenos problemas de saúde ao longo dos anos."
+        }
+      ]
+    },
+    "stressControl": {
+      "label": "Nível de estresse",
+      "question": "Como foi o seu nível de estresse no último ano?",
+      "description": "O estresse é o jeito de o corpo e a mente se prepararem para aguentar a pressão. Um momento curto não costuma fazer mal, mas, quando o estresse nunca dá trégua, desgasta o corpo e também a mente. Por isso vale olhar para ele com sinceridade.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "O estresse que nunca alivia aumenta a chance de problemas sérios mais para a frente, do coração à mente. Reconhecer em que ponto você está é o primeiro passo para aliviar essa carga."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Muitas doenças ligadas ao estilo de vida têm a ver com o estresse, e não falar dele esconde um risco real. Ver com clareza o tamanho dele ajuda a saber se está na hora de fazer algo a respeito."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "O estresse raramente fica quieto no lugar dele. Sem cuidado, entra no sono e na paciência e, aos poucos, deixa você com menos energia para as pessoas à sua volta, até que um dia vira burnout."
+        }
+      ],
+      "options": {
+        "Very Low": "Muito baixo",
+        "Low": "Baixo",
+        "Moderately Low": "Moderadamente baixo",
+        "Medium": "Médio",
+        "Moderately High": "Moderadamente alto",
+        "High": "Alto",
+        "Very High": "Muito alto"
+      }
+    },
+    "sleepControl": {
+      "label": "Sono",
+      "question": "Como você tem dormido ultimamente?",
+      "description": "O sono dá o tom de todo o resto. Depois de uma boa noite, o dia tem outra cara; depois de uma noite ruim, você sente tanto no corpo quanto no humor.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "Durante uma boa noite de sono, o corpo se recupera: o humor se equilibra e você ganha a energia de que vai precisar no dia seguinte. Só isso já é motivo para perguntar."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Dormir o suficiente, noite após noite, é uma das melhores coisas que você pode fazer pela saúde. Ajuda a equilibrar a imunidade e o estresse e, a longo prazo, ajuda a conter as doenças que encurtam a vida."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Algumas noites ruins são difíceis de esconder. À tarde, a concentração já diminuiu, a paciência também, e os pequenos erros começam a se somar. Depois de uma boa noite de sono, um dia igualzinho fica bem mais leve."
+        }
+      ],
+      "options": {
+        "Very good": "Muito bem",
+        "Good": "Bem",
+        "It could be better": "Poderia ser melhor",
+        "It varies": "Depende da noite",
+        "Very bad": "Muito mal"
+      }
+    },
+    "smokeControl": {
+      "label": "Uso de tabaco",
+      "question": "Com que frequência você usa tabaco, de qualquer tipo?",
+      "description": "A frequência com que o tabaco faz parte dos seus dias diz muito sobre a carga nos pulmões e no coração, e sobre a sua saúde como um todo.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "O tabaco ainda é a principal causa de doenças evitáveis. Saber com que frequência ele está no seu dia mostra quanto dano vai se acumulando aos poucos."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "A quantidade de tabaco que você usa, e há quanto tempo, pesa muito na sua saúde. Quanto mais claro esse retrato, mais honesta é a estimativa que podemos dar a você."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "O uso regular costuma dar sinais bem antes de qualquer diagnóstico: o fôlego fica mais curto e a energia acaba mais cedo do que antes."
+        }
+      ],
+      "options": {
+        "Rarely or never": "Raramente ou nunca",
+        "Sometimes": "Às vezes",
+        "Not daily, but often": "Com frequência, mas não todo dia",
+        "Daily": "Todo dia"
+      }
+    },
+    "cigarettesControl": {
+      "label": "Cigarros por dia",
+      "question": "Quantos cigarros você fuma por dia?",
+      "description": "O número de cigarros por dia é uma das medidas mais diretas que temos de como o tabaco influencia a sua saúde e os anos que vêm pela frente.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "Entre tudo o que encurta a vida e ainda pode mudar, fumar é uma das coisas que mais pesam. O número por dia mostra o quanto isso afeta hoje os pulmões e o coração."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Cada cigarro a mais por dia aumenta um pouquinho o risco das doenças que encurtam a vida. Às vezes, ver esse número com clareza é o que faltava para querer fumar menos."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Além do risco a longo prazo, fumar muito todo dia pesa também na hora: falta fôlego e fica um pouco mais difícil pensar com clareza, porque chega menos oxigênio ao corpo."
+        }
+      ],
+      "options": {
+        "None": "Nenhum",
+        "1 cigarette to half a pack": "Até meio maço",
+        "From half a pack to 1 pack": "De meio maço a 1 maço",
+        "1 and a half packs": "1 maço e meio",
+        "2 packs": "2 maços",
+        "3 or more packs": "3 maços ou mais"
+      }
+    },
+    "physicalControl": {
+      "label": "Exercício físico",
+      "question": "Com que frequência você faz exercício?",
+      "description": "Exercício é tudo o que acelera o coração e põe os músculos para trabalhar. Com regularidade, poucas coisas fazem tanto pelo corpo e pelo humor ao mesmo tempo.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "A regularidade com que você se movimenta é um dos sinais mais claros de como devem ser os próximos anos. Aqui, a constância conta mais do que a intensidade, por isso perguntamos sobre a frequência."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Movimentar-se com regularidade ajuda a controlar o peso e a manter longe as doenças que encurtam a vida. E ainda alivia o estresse e melhora o sono."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "O resultado aparece nos dias comuns: a energia fica mais estável e a cabeça, mais clara do que quando você se movimenta pouco."
+        }
+      ],
+      "options": {
+        "Daily": "Todo dia",
+        "Weekly": "Toda semana",
+        "Monthly": "Todo mês",
+        "I do not": "Não faço exercício"
+      }
+    },
+    "airControl": {
+      "label": "Qualidade do ar",
+      "question": "Como é a qualidade do ar onde você mora?",
+      "description": "É fácil deixar de notar o ar que você respira o dia todo, todos os dias. Mas a qualidade dele no lugar onde você mora vai pesando, aos poucos, ao longo da vida.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "O lugar onde você mora influencia a saúde, assim como o jeito como você vive. Para quem respira muita poluição ano após ano, o risco de problemas aumenta, mesmo cuidando bem de todo o resto."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Respirar ar sujo o tempo todo provoca e agrava doenças que encurtam a vida, porque age pouco a pouco nos pulmões e no coração. Levar isso em conta deixa a estimativa mais perto da sua vida real."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Talvez você sinta antes de saber o que é: uma tosse que não passa ou, nos piores dias, um fôlego mais curto que o normal."
+        }
+      ],
+      "options": {
+        "Very Good (no smog)": "Muito boa (sem poluição)",
+        "Good": "Boa",
+        "Moderately Good": "Mais para boa",
+        "Average": "Nem boa nem ruim",
+        "Moderately Bad": "Mais para ruim",
+        "Bad": "Ruim",
+        "Very Bad (lots of smog)": "Muito ruim (muita poluição)"
+      }
+    },
+    "alcoholControl": {
+      "label": "Consumo de álcool",
+      "question": "Com que frequência você bebe álcool?",
+      "description": "Vale olhar com sinceridade para quanto você bebe e com que frequência. O costume diz mais sobre o efeito na saúde do que uma noite isolada.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "A bebida influencia a saúde e os anos de vida de um jeito fácil de subestimar. Se sabemos quanto você bebe e com que frequência, podemos dar a isso o peso certo, em vez de adivinhar."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Quando a bebida passa de um copo de vez em quando, o custo começa a aparecer: primeiro no corpo e, em pouco tempo, no humor e nas pessoas à sua volta. Quanto mais se bebe, mais esse custo sobe."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Mesmo sem exagero, o álcool deixa o dia um pouco menos nítido: a memória e a concentração perdem força, e nem sempre você nota até o efeito já ter se acumulado."
+        }
+      ],
+      "options": {
+        "Never": "Nunca",
+        "Once a Month": "1 vez por mês",
+        "2-4 Times per Month": "De 2 a 4 vezes por mês",
+        "2 Times a Week": "2 vezes por semana",
+        "Daily": "Todo dia",
+        "Several times a day": "Várias vezes por dia"
+      }
+    },
+    "dietControl": {
+      "label": "Qualidade da alimentação",
+      "question": "Como você diria que é a sua alimentação?",
+      "description": "É uma chance de olhar com calma para o que você come na maioria dos dias. O que vai para o prato alimenta a sua energia agora e a sua saúde por muitos anos.",
+      "overview": [
+        {
+          "title": "Por que perguntamos",
+          "body": "O que você come, dia após dia, é uma das poucas coisas que influenciam a saúde e estão de fato nas suas mãos. Reconhecer como isso está hoje é o primeiro passo para mudar."
+        },
+        {
+          "title": "Por que isso importa",
+          "body": "Comer bem faz mais do que manter o corpo funcionando. Ajuda a equilibrar o humor e a pensar com clareza e, com os anos, ajuda a conter as doenças que vão encurtando a vida aos poucos."
+        },
+        {
+          "title": "Como isso aparece",
+          "body": "Depois de um bom tempo comendo bem, você sente nas pequenas coisas: a energia mais estável, a cabeça mais clara à tarde. E, de quebra, esse mesmo hábito cuida do seu peso e da sua imunidade."
+        }
+      ],
+      "options": {
+        "Excellent": "Excelente",
+        "Good": "Boa",
+        "Moderately Good": "Mais para boa",
+        "Average": "Nem boa nem ruim",
+        "Moderately Bad": "Mais para ruim",
+        "Bad": "Ruim",
+        "Terrible": "Muito ruim"
+      }
+    }
+  }
+}

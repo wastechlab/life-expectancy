@@ -1,0 +1,265 @@
+{
+  "questions": {
+    "agingWellControl": {
+      "label": "Dein Blick aufs Alter",
+      "question": "Denkst du eher mit Hoffnung oder mit Sorge ans Älterwerden?",
+      "description": "Wie du übers Älterwerden denkst, färbt nicht nur auf die Stimmung ab. Was du von diesen Jahren erwartest, prägt oft auch die Gewohnheiten und Entscheidungen bis dahin.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Studien zeigen immer wieder: Was du vom Älterwerden erwartest, hat wirklich Einfluss darauf, wie es verläuft. Wer mit etwas Hoffnung nach vorn schaut, sorgt meist anders für sich als jemand, der insgeheim damit rechnet, dass es nur bergab geht."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Ein hoffnungsvoller Blick aufs Alter wird mit weniger Stress in Verbindung gebracht und in mehreren Langzeitstudien auch mit einem längeren Leben. Wer düster nach vorn schaut, hat eher mehr Stress und entfernt sich nach und nach von dem, was gesund hält."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Diese Haltung zeigt sich in ganz normalen Entscheidungen, etwa darin, ob du weiter Neues lernst oder es langsam einschlafen lässt. Wer gute Jahre erwartet, ist eher bereit, etwas für sie zu tun."
+        }
+      ],
+      "options": {
+        "I'm very optimistic": "Ich bin sehr optimistisch",
+        "I feel I'm aging well": "Ich finde, ich altere gut",
+        "I'm cautiously optimistic": "Ich bin vorsichtig optimistisch",
+        "I feel neutral about aging": "Ich sehe das Altern neutral",
+        "I'm somewhat pessimistic": "Ich bin etwas pessimistisch",
+        "I'm dreading my older years": "Ich habe Angst vor dem Alter",
+        "I'm very pessimistic": "Ich bin sehr pessimistisch"
+      }
+    },
+    "bmiControl": {
+      "label": "Dein BMI",
+      "question": "Wie hoch ist dein BMI (Body-Mass-Index)?",
+      "description": "Der BMI ist ein grober Wert: Er setzt Größe und Gewicht ins Verhältnis und gibt einen Hinweis auf den Anteil an Körperfett. Genau ist er nicht, aber ein brauchbarer Anfang, wenn du wissen willst, wie dein Gewicht zu deiner Größe passt.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Der BMI zeigt schnell, wo dein Gewicht im Verhältnis zu deiner Größe liegt. Das ist nach wie vor einer der verlässlicheren frühen Hinweise auf Gesundheitsrisiken, die mit dem Gewicht zu tun haben."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Ein Gewicht im gesunden Bereich senkt das Risiko für die großen chronischen Krankheiten. Auch im Alltag merkst du es: Du bewegst dich leichter."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Liegt das Gewicht weit außerhalb des gesunden Bereichs, merkt man das meist an der Ausdauer und daran, wie oft über die Jahre kleine Beschwerden auftauchen."
+        }
+      ]
+    },
+    "stressControl": {
+      "label": "Stresslevel",
+      "question": "Wie hoch war dein Stresslevel in den letzten zwölf Monaten?",
+      "description": "Stress ist die Art, wie Körper und Kopf sich gegen Druck wehren. Ein kurzer Schub ist ziemlich harmlos, aber wenn der Stress nie nachlässt, zehrt er an beidem. Deshalb lohnt es sich, ihn ehrlich einzuschätzen.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Stress, der nie nachlässt, erhöht das Risiko für ernste Probleme in der Zukunft, für das Herz ebenso wie für die Psyche. Zu wissen, wo du stehst, ist der erste Schritt, ihn zu verringern."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Sehr viele Krankheiten, die mit dem Lebensstil zu tun haben, gehen auf Stress zurück. Kommt er nicht zur Sprache, bleibt ein echtes Risiko verborgen. Schätzt du ihn nüchtern ein, siehst du, ob es Zeit ist, etwas zu tun."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Stress bleibt selten, wo er ist. Lässt man ihn laufen, stört er den Schlaf, macht ungeduldig und zehrt an der Kraft, die für die Menschen um dich herum bleibt. Eines Tages kann daraus ein Burnout werden."
+        }
+      ],
+      "options": {
+        "Very Low": "Sehr niedrig",
+        "Low": "Niedrig",
+        "Moderately Low": "Eher niedrig",
+        "Medium": "Mittel",
+        "Moderately High": "Eher hoch",
+        "High": "Hoch",
+        "Very High": "Sehr hoch"
+      }
+    },
+    "sleepControl": {
+      "label": "Schlaf",
+      "question": "Wie schläfst du zurzeit?",
+      "description": "Schlaf gibt den Ton für alles andere an. Nach einer guten Nacht fühlt sich der Tag anders an, und nach einer schlechten merkst du es am Körper und an der Stimmung.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Bei gutem Schlaf erholt sich der Körper die ganze Nacht: Die Stimmung gleicht sich aus, und du hast Energie für den nächsten Tag. Schon deshalb fragen wir danach."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Genug Schlaf, Nacht für Nacht, gehört zum Besten, was du für deine Gesundheit tun kannst. Er stärkt das Immunsystem, hilft beim Umgang mit Stress und senkt auf lange Sicht das Risiko für Krankheiten, die das Leben verkürzen."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Ein paar schlechte Nächte lassen sich kaum verbergen. Am Nachmittag lässt die Konzentration nach, die Geduld gleich mit, und kleine Fehler häufen sich. Nach gutem Schlaf fühlt sich der gleiche Tag viel leichter an."
+        }
+      ],
+      "options": {
+        "Very good": "Sehr gut",
+        "Good": "Gut",
+        "It could be better": "Könnte besser sein",
+        "It varies": "Mal gut, mal schlecht",
+        "Very bad": "Sehr schlecht"
+      }
+    },
+    "smokeControl": {
+      "label": "Tabak",
+      "question": "Wie oft rauchst du oder nimmst Tabak in anderer Form zu dir?",
+      "description": "Wie oft du zu Tabak greifst, sagt viel darüber, was Lunge und Herz aushalten müssen, und über deine Gesundheit insgesamt.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Tabak ist nach wie vor die häufigste Ursache vermeidbarer Krankheiten. Wie oft du dazu greifst, zeigt uns, wie viel Schaden sich nach und nach ansammelt."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Wie viel Tabak es ist und wie lange schon, macht für deine Gesundheit viel aus. Je genauer dieses Bild ist, desto ehrlicher ist die Schätzung, die wir dir geben können."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Regelmäßiger Konsum macht sich meist lange vor einer Diagnose bemerkbar: Der Atem wird kürzer, und die Energie ist schneller aufgebraucht als früher."
+        }
+      ],
+      "options": {
+        "Rarely or never": "Selten oder nie",
+        "Sometimes": "Manchmal",
+        "Not daily, but often": "Nicht täglich, aber oft",
+        "Daily": "Täglich"
+      }
+    },
+    "cigarettesControl": {
+      "label": "Zigaretten am Tag",
+      "question": "Wie viele Zigaretten rauchst du am Tag?",
+      "description": "Die Zahl der Zigaretten am Tag ist eines der direktesten Maße dafür, wie Tabak deine Gesundheit und die Jahre vor dir prägt.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Unter allem, was das Leben verkürzt und sich noch ändern lässt, steht das Rauchen fast ganz oben. Die Zahl der Zigaretten am Tag zeigt uns, wie stark es Lunge und Herz gerade belastet."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Mit jeder weiteren Zigarette am Tag steigt ein wenig das Risiko für Krankheiten, die das Leben verkürzen. Manchmal reicht es, diese Zahl nüchtern vor sich zu sehen, um weniger zu rauchen."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Neben dem langfristigen Risiko spürt man starkes tägliches Rauchen auch sofort: Man kommt schneller außer Atem und kann sich etwas schlechter konzentrieren, weil der Körper weniger Sauerstoff bekommt."
+        }
+      ],
+      "options": {
+        "None": "Keine",
+        "1 cigarette to half a pack": "1 Zigarette bis ½ Packung",
+        "From half a pack to 1 pack": "½ bis 1 Packung",
+        "1 and a half packs": "1½ Packungen",
+        "2 packs": "2 Packungen",
+        "3 or more packs": "3 Packungen oder mehr"
+      }
+    },
+    "physicalControl": {
+      "label": "Bewegung",
+      "question": "Wie oft treibst du Sport oder bewegst dich richtig?",
+      "description": "Dazu zählt alles, was den Puls steigen lässt und die Muskeln fordert. Wenn es regelmäßig ist, tut kaum etwas Körper und Stimmung zugleich so gut.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Wie regelmäßig du dich bewegst, ist eines der deutlichsten Zeichen dafür, wie die nächsten Jahre wahrscheinlich verlaufen. Regelmäßigkeit zählt hier mehr als Intensität, darum fragen wir, wie oft du dich bewegst."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Regelmäßige Bewegung hilft, das Gewicht zu halten, und senkt das Risiko für Krankheiten, die das Leben verkürzen. Nebenbei baut sie Stress ab und sorgt für besseren Schlaf."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Es zahlt sich an ganz normalen Tagen aus: Die Energie bleibt gleichmäßiger und der Kopf klarer, als wenn du nur sitzen würdest."
+        }
+      ],
+      "options": {
+        "Daily": "Täglich",
+        "Weekly": "Wöchentlich",
+        "Monthly": "Monatlich",
+        "I do not": "Gar nicht"
+      }
+    },
+    "airControl": {
+      "label": "Luftqualität",
+      "question": "Wie gut ist die Luft dort, wo du wohnst?",
+      "description": "Die Luft, die du den ganzen Tag und jeden Tag atmest, bemerkst du irgendwann kaum noch. Dabei macht es über ein ganzes Leben immer mehr aus, wie sauber sie bei dir ist.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Wo du lebst, prägt deine Gesundheit genauso wie die Art, wie du lebst. Wer Jahr für Jahr stark belastete Luft atmet, hat ein höheres Risiko für Beschwerden, auch wenn sonst alles stimmt."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Wer ständig schmutzige Luft atmet, belastet nach und nach Lunge und Herz. So entstehen Krankheiten, die das Leben verkürzen, und bestehende werden schlimmer. Rechnen wir das mit ein, passt die Schätzung besser zu deinem Alltag."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Vielleicht spürst du es, bevor du weißt, was es ist: ein Husten, der nicht weggeht, oder an den schlimmsten Tagen etwas weniger Ausdauer als sonst."
+        }
+      ],
+      "options": {
+        "Very Good (no smog)": "Sehr gut (kein Smog)",
+        "Good": "Gut",
+        "Moderately Good": "Eher gut",
+        "Average": "Mittel",
+        "Moderately Bad": "Eher schlecht",
+        "Bad": "Schlecht",
+        "Very Bad (lots of smog)": "Sehr schlecht (viel Smog)"
+      }
+    },
+    "alcoholControl": {
+      "label": "Alkohol",
+      "question": "Wie oft trinkst du normalerweise Alkohol?",
+      "description": "Es lohnt sich, ehrlich hinzuschauen, wie oft und wie viel du trinkst. Die Gewohnheit sagt mehr über die Wirkung auf deine Gesundheit als jeder einzelne Abend.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Alkohol wirkt auf die Gesundheit und die Lebensjahre in einer Weise, die man leicht unterschätzt. Wenn wir wissen, wie viel und wie oft du trinkst, können wir das angemessen einrechnen, statt zu raten."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Wer mehr trinkt als ab und zu ein Glas, merkt mit der Zeit die Folgen: zuerst am Körper, bald auch an der Stimmung und im Umgang mit anderen. Je mehr es wird, desto schneller nehmen die Folgen zu."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Auch ohne große Mengen stumpft Alkohol etwas ab: Gedächtnis und Konzentration lassen nach, und oft fällt das erst nach einer Weile auf."
+        }
+      ],
+      "options": {
+        "Never": "Nie",
+        "Once a Month": "1-mal im Monat",
+        "2-4 Times per Month": "2- bis 4-mal im Monat",
+        "2 Times a Week": "2-mal in der Woche",
+        "Daily": "Täglich",
+        "Several times a day": "Mehrmals am Tag"
+      }
+    },
+    "dietControl": {
+      "label": "Ernährung",
+      "question": "Mal ehrlich, wie ernährst du dich?",
+      "description": "Hier kannst du in Ruhe anschauen, wie du an den meisten Tagen isst. Was auf dem Teller landet, gibt dir jetzt Energie und wirkt noch Jahre später auf deine Gesundheit.",
+      "overview": [
+        {
+          "title": "Warum wir fragen",
+          "body": "Wie du Tag für Tag isst, gehört zu den wenigen Dingen, die für die Gesundheit zählen und die du wirklich selbst in der Hand hast. Zu wissen, wo du stehst, ist der erste Schritt, etwas zu ändern."
+        },
+        {
+          "title": "Warum es wichtig ist",
+          "body": "Gutes Essen hält nicht nur den Körper am Laufen. Es sorgt für eine ausgeglichene Stimmung und klares Denken und senkt über die Jahre das Risiko für Krankheiten, die das Leben verkürzen."
+        },
+        {
+          "title": "Wie es sich zeigt",
+          "body": "Wer sich lange genug gut ernährt, spürt es in kleinen Dingen: gleichmäßigere Energie und ein klarerer Kopf am Nachmittag. Dieselbe Gewohnheit hilft nebenbei auch dem Gewicht und den Abwehrkräften."
+        }
+      ],
+      "options": {
+        "Excellent": "Sehr gut",
+        "Good": "Gut",
+        "Moderately Good": "Eher gut",
+        "Average": "Mittelmäßig",
+        "Moderately Bad": "Eher schlecht",
+        "Bad": "Schlecht",
+        "Terrible": "Sehr schlecht"
+      }
+    }
+  }
+}

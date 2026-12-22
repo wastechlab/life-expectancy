@@ -1,0 +1,265 @@
+{
+  "questions": {
+    "agingWellControl": {
+      "label": "Regard sur la vieillesse",
+      "question": "Vieillir vous inspire-t-il plutôt de l'espoir ou de l'inquiétude ?",
+      "description": "Ce que vous ressentez à l'idée de vieillir ne joue pas que sur l'humeur. La façon dont vous imaginez ces années influence souvent vos habitudes et vos choix d'ici là.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "Les recherches le montrent régulièrement : la vieillesse à laquelle on s'attend influence réellement celle que l'on vit. Quand on regarde devant soi avec un peu d'espoir, on prend souvent soin de soi autrement que quand on s'attend, sans le dire, à décliner."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Un regard confiant sur l'âge est associé à moins de stress et, dans plusieurs études de longue durée, à une vie plus longue. Un regard plus sombre tend à nourrir le stress, et on délaisse peu à peu ce qui maintient en bonne santé."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Ce regard transparaît dans les choix ordinaires : continuer à apprendre, ou perdre peu à peu son élan. Quand on s'attend à de belles années, on fait plus volontiers des efforts pour elles."
+        }
+      ],
+      "options": {
+        "I'm very optimistic": "Je suis très optimiste",
+        "I feel I'm aging well": "Je sens que je vieillis bien",
+        "I'm cautiously optimistic": "Je garde un optimisme prudent",
+        "I feel neutral about aging": "Ni optimiste ni pessimiste",
+        "I'm somewhat pessimistic": "Je suis un peu pessimiste",
+        "I'm dreading my older years": "Je redoute la vieillesse",
+        "I'm very pessimistic": "Je suis très pessimiste"
+      }
+    },
+    "bmiControl": {
+      "label": "Votre IMC",
+      "question": "Quel est votre IMC (indice de masse corporelle) ?",
+      "description": "L'IMC est un chiffre approximatif : il met en rapport la taille et le poids pour donner une idée de la part de graisse dans le corps. La mesure est sommaire, mais c'est un bon point de départ pour situer votre poids par rapport à votre taille.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "L'IMC montre rapidement où se situe votre poids par rapport à votre taille. Parmi les premiers indices d'un risque pour la santé lié au poids, il reste l'un des plus fiables."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Garder un poids dans une zone saine réduit le risque des grandes maladies chroniques. Au quotidien, cela se sent aussi : on bouge plus facilement."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Quand le poids s'éloigne beaucoup de la zone saine, cela finit généralement par se sentir dans l'endurance, et les petits ennuis de santé reviennent plus souvent au fil des ans."
+        }
+      ]
+    },
+    "stressControl": {
+      "label": "Niveau de stress",
+      "question": "Quel a été votre niveau de stress au cours des douze derniers mois ?",
+      "description": "Le stress est la façon dont le corps et l'esprit font face à la pression. Un bref épisode est plutôt inoffensif, mais un stress qui ne retombe jamais use le corps comme l'esprit. Cela vaut donc la peine de l'évaluer honnêtement.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "Un stress qui ne s'apaise pas augmente le risque de problèmes sérieux plus tard, pour le cœur comme pour la santé mentale. Savoir où vous en êtes est le premier pas pour l'alléger."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Le stress est à l'origine de tant de maladies liées au mode de vie que, si l'on n'en parle pas, on passe à côté d'un vrai risque. Le mesurer simplement vous aide à voir s'il est temps d'agir."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Le stress reste rarement dans son coin. Si on le laisse faire, il gâche le sommeil, use la patience et prend l'énergie qui restait pour les proches. Un jour, il peut mener à l'épuisement."
+        }
+      ],
+      "options": {
+        "Very Low": "Très faible",
+        "Low": "Faible",
+        "Moderately Low": "Plutôt faible",
+        "Medium": "Moyen",
+        "Moderately High": "Plutôt élevé",
+        "High": "Élevé",
+        "Very High": "Très élevé"
+      }
+    },
+    "sleepControl": {
+      "label": "Sommeil",
+      "question": "Comment dormez-vous en ce moment ?",
+      "description": "Le sommeil donne le ton à tout le reste. Après une bonne nuit, la journée n'a pas la même saveur ; après une mauvaise, le corps et l'humeur s'en ressentent.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "Pendant une bonne nuit de sommeil, le corps récupère, l'humeur se stabilise et vous retrouvez de l'énergie pour le lendemain. Rien que pour cela, la question mérite d'être posée."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Dormir assez, nuit après nuit, est l'une des meilleures choses que vous puissiez faire pour votre santé. Le sommeil soutient l'immunité, aide à réguler le stress et, à long terme, réduit le risque de maladies qui raccourcissent la vie."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Quelques mauvaises nuits sont difficiles à cacher. L'après-midi, l'attention baisse, la patience aussi, et les petites erreurs commencent à s'accumuler. Après une bonne nuit, une journée identique paraît bien plus légère."
+        }
+      ],
+      "options": {
+        "Very good": "Très bien",
+        "Good": "Bien",
+        "It could be better": "Cela pourrait être mieux",
+        "It varies": "Cela dépend des nuits",
+        "Very bad": "Très mal"
+      }
+    },
+    "smokeControl": {
+      "label": "Tabac",
+      "question": "À quelle fréquence fumez-vous ou consommez-vous du tabac sous une autre forme ?",
+      "description": "La place du tabac dans vos journées en dit long sur ce que supportent vos poumons et votre cœur, et plus largement sur votre santé.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "Le tabac reste la première cause de maladies évitables. Savoir à quelle fréquence vous en consommez nous indique combien de dégâts s'accumulent peu à peu."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "La quantité de tabac et le nombre d'années comptent beaucoup pour votre santé. Plus cette image est précise, plus l'estimation que nous pouvons vous donner est fidèle."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Une consommation régulière se fait souvent sentir bien avant tout diagnostic : le souffle devient plus court et l'énergie retombe plus tôt qu'avant."
+        }
+      ],
+      "options": {
+        "Rarely or never": "Rarement ou jamais",
+        "Sometimes": "Parfois",
+        "Not daily, but often": "Souvent, mais pas chaque jour",
+        "Daily": "Chaque jour"
+      }
+    },
+    "cigarettesControl": {
+      "label": "Cigarettes par jour",
+      "question": "Combien de cigarettes fumez-vous par jour ?",
+      "description": "Le nombre de cigarettes par jour est l'une des mesures les plus directes de l'effet du tabac sur votre santé et sur les années à venir.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "Parmi tout ce qui raccourcit la vie et que l'on peut encore changer, le tabac est presque en tête. Le nombre de cigarettes par jour nous dit combien il pèse en ce moment sur vos poumons et votre cœur."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Chaque cigarette de plus par jour augmente un peu le risque des maladies qui raccourcissent la vie. Voir ce chiffre tel qu'il est, c'est parfois ce qui donne envie de réduire."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Au-delà du risque à long terme, une forte consommation quotidienne se sent tout de suite : on s'essouffle plus vite et on se concentre un peu moins bien, car le corps reçoit moins d'oxygène."
+        }
+      ],
+      "options": {
+        "None": "Aucune",
+        "1 cigarette to half a pack": "De 1 cigarette à un demi-paquet",
+        "From half a pack to 1 pack": "D'un demi-paquet à 1 paquet",
+        "1 and a half packs": "1 paquet et demi",
+        "2 packs": "2 paquets",
+        "3 or more packs": "3 paquets ou plus"
+      }
+    },
+    "physicalControl": {
+      "label": "Activité physique",
+      "question": "À quelle fréquence faites-vous de l'exercice ?",
+      "description": "Tout ce qui accélère le cœur et fait travailler les muscles compte. Avec de la régularité, peu de choses font autant de bien au corps et à l'humeur à la fois.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "La régularité avec laquelle vous bougez est l'un des signes les plus clairs de ce que seront probablement les prochaines années. Elle compte ici plus que l'intensité, c'est pourquoi la question porte sur la fréquence."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Bouger régulièrement aide à stabiliser le poids et réduit le risque de maladies qui raccourcissent la vie. Cela apaise aussi le stress et améliore le sommeil."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Le bénéfice se sent dans les jours ordinaires : une énergie plus stable et des idées plus claires que si l'on restait sans bouger."
+        }
+      ],
+      "options": {
+        "Daily": "Chaque jour",
+        "Weekly": "Chaque semaine",
+        "Monthly": "Chaque mois",
+        "I do not": "Jamais"
+      }
+    },
+    "airControl": {
+      "label": "Qualité de l'air",
+      "question": "Comment est l'air là où vous vivez ?",
+      "description": "L'air que l'on respire à longueur de journée, on finit vite par l'oublier. Sa qualité là où vous vivez compte pourtant de plus en plus au fil d'une vie.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "L'endroit où vous vivez agit sur votre santé aussi sûrement que votre façon de vivre. Quand on respire un air très pollué année après année, le risque de problèmes augmente, même quand on prend soin de tout le reste."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Une exposition constante à un air pollué provoque et aggrave des maladies qui raccourcissent la vie, en agissant peu à peu sur les poumons et le cœur. En tenir compte rapproche l'estimation de votre vie réelle."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Vous le sentirez peut-être avant de pouvoir mettre un mot dessus : une toux qui traîne, ou un souffle un peu plus court les pires jours."
+        }
+      ],
+      "options": {
+        "Very Good (no smog)": "Très bon (pas de smog)",
+        "Good": "Bon",
+        "Moderately Good": "Plutôt bon",
+        "Average": "Moyen",
+        "Moderately Bad": "Plutôt mauvais",
+        "Bad": "Mauvais",
+        "Very Bad (lots of smog)": "Très mauvais (beaucoup de smog)"
+      }
+    },
+    "alcoholControl": {
+      "label": "Alcool",
+      "question": "D'habitude, à quelle fréquence buvez-vous de l'alcool ?",
+      "description": "Cela vaut la peine de regarder honnêtement à quelle fréquence et en quelle quantité vous buvez. L'habitude en dit plus sur les effets de l'alcool sur votre santé que n'importe quelle soirée isolée.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "L'alcool agit sur la santé et sur les années de vie d'une façon que l'on sous-estime facilement. Savoir combien et à quelle fréquence vous buvez nous permet d'en tenir compte avec justesse, plutôt que de deviner."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Au-delà d'un verre de temps en temps, les effets commencent à se voir : d'abord sur le corps, puis assez vite sur l'humeur et sur les personnes qui vous entourent. Plus la consommation est forte, plus ces effets s'aggravent vite."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Même sans excès, l'alcool émousse un peu les journées : la mémoire et l'attention faiblissent, et on met parfois du temps à le remarquer."
+        }
+      ],
+      "options": {
+        "Never": "Jamais",
+        "Once a Month": "1 fois par mois",
+        "2-4 Times per Month": "2 à 4 fois par mois",
+        "2 Times a Week": "2 fois par semaine",
+        "Daily": "Chaque jour",
+        "Several times a day": "Plusieurs fois par jour"
+      }
+    },
+    "dietControl": {
+      "label": "Qualité de l'alimentation",
+      "question": "Honnêtement, comment mangez-vous ?",
+      "description": "C'est l'occasion de regarder simplement comment vous mangez la plupart du temps. Ce qui arrive dans l'assiette nourrit votre énergie d'aujourd'hui et votre santé pour des années.",
+      "overview": [
+        {
+          "title": "Pourquoi cette question",
+          "body": "La façon dont vous mangez, jour après jour, est l'une des rares choses qui comptent pour la santé et que vous avez vraiment en main. Voir où vous en êtes est le premier pas pour faire bouger les choses."
+        },
+        {
+          "title": "Pourquoi c'est important",
+          "body": "Bien manger ne sert pas qu'à nourrir le corps. Cela aide à garder une humeur stable et les idées claires et, au fil des ans, réduit le risque de maladies qui raccourcissent la vie."
+        },
+        {
+          "title": "Comment cela se manifeste",
+          "body": "Quand on mange bien depuis un certain temps, cela se sent dans les petites choses : une énergie plus stable, des idées plus claires l'après-midi. La même habitude aide aussi à garder un poids sain et de bonnes défenses naturelles."
+        }
+      ],
+      "options": {
+        "Excellent": "Très bien",
+        "Good": "Bien",
+        "Moderately Good": "Plutôt bien",
+        "Average": "Ni bien ni mal",
+        "Moderately Bad": "Plutôt mal",
+        "Bad": "Mal",
+        "Terrible": "Très mal"
+      }
+    }
+  }
+}

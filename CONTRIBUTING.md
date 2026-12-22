@@ -75,7 +75,9 @@ step with the English.
   English is no longer the recorded one, on each run until the translation is brought up to date.
 
 A translation follows the Writing rules below in its own language and keeps each term the same in every
-question. Russian speaks to the reader as «вы», in lower case, in the warm, plain voice of Wastime.
+question. The texts speak to the reader in the warm, plain voice of Wastime: Spanish as «tú», Portuguese as
+«você», Polish as «ty», French as «vous», German as «du», Russian as «вы» in lower case. An option stands in a
+narrow list on a phone, so it is at most 32 characters long.
 
 ## Writing
 
